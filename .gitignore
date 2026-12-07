@@ -1,0 +1,31 @@
+# Unreal Engine 4 build/cache output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.idea/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.pdb
+__pycache__/
+*.pyc
+
+# Per-user editor folder
+Content/Developers/
+
+# Epic Games content (Paragon packs, about 14 GB). Not stored in git: add the packs from Fab (see README.md).
+Content/Paragon*/
+Content/KiteDemo/
+Content/SampleMap/
+Content/Lighting/
+Content/MobileStarterContent/
+
+# Quaternius Asset License (QAL) packs must not be redistributed as assets (see CREDITS.md).
+# Uncomment before pushing to a PUBLIC repository.
+# ArtSource/LowPoly/Quaternius_FantasyRaces/
+# ArtSource/LowPoly/Quaternius_Bestiary/
+# (Their imported meshes/textures are in Content/Art/LowPoly/Quaternius/{Characters,Enemies,Materials,Textures}, mixed with CC0 files.)

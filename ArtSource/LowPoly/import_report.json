@@ -1,0 +1,5636 @@
+{
+ "generated": "2026-12-07 22:41:41",
+ "root": "/Game/Art/LowPoly",
+ "skeletons": [
+  "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+  "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Skeleton.Bat_Bat_Skeleton",
+  "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Skeleton.Bat_Eyes_Skeleton",
+  "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+  "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Skeleton.Dragon_Eyes_Skeleton",
+  "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Skeleton.Skeleton_Skeleton",
+  "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Skeleton.Slime_Skeleton",
+  "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton"
+ ],
+ "skeletal_meshes": [
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Characters/Barbarian.Barbarian",
+   "bounds": {
+    "origin": [
+     0.0,
+     10.7,
+     119.9
+    ],
+    "size": [
+     194.3,
+     126.4,
+     239.8
+    ]
+   },
+   "slots": [
+    "barbarian"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+   "bounds": {
+    "origin": [
+     0.0,
+     11.2,
+     127.2
+    ],
+    "size": [
+     194.3,
+     130.8,
+     254.3
+    ]
+   },
+   "slots": [
+    "knight"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Characters/Mage.Mage",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.7,
+     132.5
+    ],
+    "size": [
+     194.3,
+     196.6,
+     265.5
+    ]
+   },
+   "slots": [
+    "mage"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Characters/Ranger.Ranger",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.0,
+     113.5
+    ],
+    "size": [
+     194.3,
+     104.9,
+     227.5
+    ]
+   },
+   "slots": [
+    "ranger"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Characters/Rogue.Rogue",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.9,
+     108.8
+    ],
+    "size": [
+     194.5,
+     114.4,
+     218.0
+    ]
+   },
+   "slots": [
+    "rogue"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Characters/Rogue_Hooded.Rogue_Hooded",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.8,
+     108.4
+    ],
+    "size": [
+     194.5,
+     109.9,
+     217.3
+    ]
+   },
+   "slots": [
+    "rogue"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Mage.Skeleton_Mage",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.9,
+     131.5
+    ],
+    "size": [
+     193.8,
+     173.5,
+     263.0
+    ]
+   },
+   "slots": [
+    "skeleton",
+    "Glow"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Minion.Skeleton_Minion",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.2,
+     108.3
+    ],
+    "size": [
+     193.8,
+     91.2,
+     216.6
+    ]
+   },
+   "slots": [
+    "skeleton",
+    "Glow"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Rogue.Skeleton_Rogue",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.5,
+     115.4
+    ],
+    "size": [
+     194.3,
+     115.3,
+     230.8
+    ]
+   },
+   "slots": [
+    "skeleton",
+    "Glow"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Warrior.Skeleton_Warrior",
+   "bounds": {
+    "origin": [
+     0.0,
+     -2.9,
+     129.5
+    ],
+    "size": [
+     194.3,
+     145.9,
+     259.0
+    ]
+   },
+   "slots": [
+    "skeleton",
+    "Glow"
+   ],
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "facing_yaw": 90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Characters/Elf_Female.Elf_Female",
+   "bounds": {
+    "origin": [
+     0.0,
+     3.1,
+     90.5
+    ],
+    "size": [
+     150.4,
+     29.6,
+     181.2
+    ]
+   },
+   "slots": [
+    "MI_Elf_Female",
+    "MI_Eyes_Green",
+    "MI_FantasyHair"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "facing_yaw": -90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Characters/Elf_Male.Elf_Male",
+   "bounds": {
+    "origin": [
+     0.0,
+     3.1,
+     94.4
+    ],
+    "size": [
+     186.4,
+     37.5,
+     189.5
+    ]
+   },
+   "slots": [
+    "MI_Elf_Male",
+    "MI_Eyes_Green",
+    "MI_FantasyHair"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "facing_yaw": -90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Characters/Orc_Female.Orc_Female",
+   "bounds": {
+    "origin": [
+     0.0,
+     13.7,
+     87.3
+    ],
+    "size": [
+     150.4,
+     50.8,
+     174.7
+    ]
+   },
+   "slots": [
+    "MI_Orc_Female",
+    "MI_Eyes_Orc",
+    "MI_FantasyHair"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "facing_yaw": -90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Characters/Orc_Male.Orc_Male",
+   "bounds": {
+    "origin": [
+     0.0,
+     4.9,
+     92.1
+    ],
+    "size": [
+     186.4,
+     41.1,
+     184.8
+    ]
+   },
+   "slots": [
+    "MI_Orc_Male",
+    "MI_Eyes_Brown",
+    "MI_FantasyHair"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "facing_yaw": -90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Enemies/Imp.Imp",
+   "bounds": {
+    "origin": [
+     0.0,
+     -15.4,
+     83.7
+    ],
+    "size": [
+     175.4,
+     67.6,
+     167.8
+    ]
+   },
+   "slots": [
+    "MI_Imp"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "facing_yaw": -90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Enemies/Puglin.Puglin",
+   "bounds": {
+    "origin": [
+     0.0,
+     -14.5,
+     46.2
+    ],
+    "size": [
+     146.8,
+     61.1,
+     93.1
+    ]
+   },
+   "slots": [
+    "MI_Puglin"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "facing_yaw": -90.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat.Bat_Bat",
+   "bounds": {
+    "origin": [
+     8.2,
+     -72.7,
+     246.7
+    ],
+    "size": [
+     273.3,
+     431.4,
+     407.8
+    ]
+   },
+   "slots": [
+    "Main",
+    "Black",
+    "Belly",
+    "Nose"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Skeleton.Bat_Bat_Skeleton",
+   "facing_yaw": 89.7
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat.Bat_Eyes",
+   "bounds": {
+    "origin": [
+     0.0,
+     91.8,
+     309.1
+    ],
+    "size": [
+     130.4,
+     45.1,
+     46.4
+    ]
+   },
+   "slots": [
+    "Main",
+    "Eyes"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Skeleton.Bat_Eyes_Skeleton",
+   "facing_yaw": null
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon.Dragon_Dragon",
+   "bounds": {
+    "origin": [
+     0.0,
+     -4.4,
+     205.6
+    ],
+    "size": [
+     341.0,
+     371.1,
+     385.2
+    ]
+   },
+   "slots": [
+    "Main",
+    "Wings",
+    "Belly",
+    "Claws"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+   "facing_yaw": 89.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon.Dragon_Eyes",
+   "bounds": {
+    "origin": [
+     0.0,
+     120.4,
+     318.0
+    ],
+    "size": [
+     95.3,
+     27.6,
+     28.4
+    ]
+   },
+   "slots": [
+    "Main",
+    "Eyes"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Skeleton.Dragon_Eyes_Skeleton",
+   "facing_yaw": null
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton.Skeleton",
+   "bounds": {
+    "origin": [
+     -0.2,
+     2.8,
+     256.4
+    ],
+    "size": [
+     460.5,
+     132.9,
+     509.0
+    ]
+   },
+   "slots": [
+    "Skeleton"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Skeleton.Skeleton_Skeleton",
+   "facing_yaw": null
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Slime.Slime",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     96.0
+    ],
+    "size": [
+     253.7,
+     306.2,
+     194.8
+    ]
+   },
+   "slots": [
+    "Body",
+    "Eyes"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Skeleton.Slime_Skeleton",
+   "facing_yaw": -0.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard.UAL1_Standard",
+   "bounds": {
+    "origin": [
+     0.0,
+     -2.1,
+     91.5
+    ],
+    "size": [
+     194.4,
+     37.0,
+     182.9
+    ]
+   },
+   "slots": [
+    "M_Main",
+    "M_Joints"
+   ],
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "facing_yaw": -90.0
+  }
+ ],
+ "animations": [
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_1H_Attack_Chop.Rig_Medium_CombatMelee_Melee_1H_Attack_Chop",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_1H_Attack_Jump_Chop.Rig_Medium_CombatMelee_Melee_1H_Attack_Jump_Chop",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_1H_Attack_Slice_Diagonal.Rig_Medium_CombatMelee_Melee_1H_Attack_Slice_Diagonal",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_1H_Attack_Slice_Horizontal.Rig_Medium_CombatMelee_Melee_1H_Attack_Slice_Horizontal",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.367
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_1H_Attack_Stab.Rig_Medium_CombatMelee_Melee_1H_Attack_Stab",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_2H_Attack_Chop.Rig_Medium_CombatMelee_Melee_2H_Attack_Chop",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.633
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_2H_Attack_Slice.Rig_Medium_CombatMelee_Melee_2H_Attack_Slice",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.1
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_2H_Attack_Spin.Rig_Medium_CombatMelee_Melee_2H_Attack_Spin",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_2H_Attack_Spinning.Rig_Medium_CombatMelee_Melee_2H_Attack_Spinning",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_2H_Attack_Stab.Rig_Medium_CombatMelee_Melee_2H_Attack_Stab",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_2H_Idle.Rig_Medium_CombatMelee_Melee_2H_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Block.Rig_Medium_CombatMelee_Melee_Block",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Block_Attack.Rig_Medium_CombatMelee_Melee_Block_Attack",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Block_Hit.Rig_Medium_CombatMelee_Melee_Block_Hit",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Blocking.Rig_Medium_CombatMelee_Melee_Blocking",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Dualwield_Attack_Chop.Rig_Medium_CombatMelee_Melee_Dualwield_Attack_Chop",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.267
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Dualwield_Attack_Slice.Rig_Medium_CombatMelee_Melee_Dualwield_Attack_Slice",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.167
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Dualwield_Attack_Stab.Rig_Medium_CombatMelee_Melee_Dualwield_Attack_Stab",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Unarmed_Attack_Kick.Rig_Medium_CombatMelee_Melee_Unarmed_Attack_Kick",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Unarmed_Attack_Punch_A.Rig_Medium_CombatMelee_Melee_Unarmed_Attack_Punch_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.167
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_Melee_Unarmed_Idle.Rig_Medium_CombatMelee_Melee_Unarmed_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatMelee_T-Pose.Rig_Medium_CombatMelee_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_1H_Aiming.Rig_Medium_CombatRanged_Ranged_1H_Aiming",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_1H_Reload.Rig_Medium_CombatRanged_Ranged_1H_Reload",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.167
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_1H_Shoot.Rig_Medium_CombatRanged_Ranged_1H_Shoot",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_1H_Shooting.Rig_Medium_CombatRanged_Ranged_1H_Shooting",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_2H_Aiming.Rig_Medium_CombatRanged_Ranged_2H_Aiming",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_2H_Reload.Rig_Medium_CombatRanged_Ranged_2H_Reload",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_2H_Shoot.Rig_Medium_CombatRanged_Ranged_2H_Shoot",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_2H_Shooting.Rig_Medium_CombatRanged_Ranged_2H_Shooting",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Bow_Aiming_Idle.Rig_Medium_CombatRanged_Ranged_Bow_Aiming_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.833
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Bow_Draw.Rig_Medium_CombatRanged_Ranged_Bow_Draw",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Bow_Draw_Up.Rig_Medium_CombatRanged_Ranged_Bow_Draw_Up",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Bow_Idle.Rig_Medium_CombatRanged_Ranged_Bow_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.567
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Bow_Release.Rig_Medium_CombatRanged_Ranged_Bow_Release",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Bow_Release_Up.Rig_Medium_CombatRanged_Ranged_Bow_Release_Up",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.367
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Magic_Raise.Rig_Medium_CombatRanged_Ranged_Magic_Raise",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.1
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Magic_Shoot.Rig_Medium_CombatRanged_Ranged_Magic_Shoot",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Magic_Spellcasting.Rig_Medium_CombatRanged_Ranged_Magic_Spellcasting",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Magic_Spellcasting_Long.Rig_Medium_CombatRanged_Ranged_Magic_Spellcasting_Long",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.533
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_Ranged_Magic_Summon.Rig_Medium_CombatRanged_Ranged_Magic_Summon",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 4.3
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_CombatRanged_T-Pose.Rig_Medium_CombatRanged_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Death_A.Rig_Medium_General_Death_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Death_A_Pose.Rig_Medium_General_Death_A_Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Death_B.Rig_Medium_General_Death_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.633
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Death_B_Pose.Rig_Medium_General_Death_B_Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Hit_A.Rig_Medium_General_Hit_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Hit_B.Rig_Medium_General_Hit_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.867
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Idle_A.Rig_Medium_General_Idle_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Idle_B.Rig_Medium_General_Idle_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.133
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Interact.Rig_Medium_General_Interact",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.3
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_PickUp.Rig_Medium_General_PickUp",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.3
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Spawn_Air.Rig_Medium_General_Spawn_Air",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.3
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Spawn_Ground.Rig_Medium_General_Spawn_Ground",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.3
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_T-Pose.Rig_Medium_General_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Throw.Rig_Medium_General_Throw",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.367
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Use_Item.Rig_Medium_General_Use_Item",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Crawling.Rig_Medium_MovementAdvanced_Crawling",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Crouching.Rig_Medium_MovementAdvanced_Crouching",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Dodge_Backward.Rig_Medium_MovementAdvanced_Dodge_Backward",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Dodge_Forward.Rig_Medium_MovementAdvanced_Dodge_Forward",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Dodge_Left.Rig_Medium_MovementAdvanced_Dodge_Left",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Dodge_Right.Rig_Medium_MovementAdvanced_Dodge_Right",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Running_HoldingBow.Rig_Medium_MovementAdvanced_Running_HoldingBow",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Running_HoldingRifle.Rig_Medium_MovementAdvanced_Running_HoldingRifle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Running_Strafe_Left.Rig_Medium_MovementAdvanced_Running_Strafe_Left",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Running_Strafe_Right.Rig_Medium_MovementAdvanced_Running_Strafe_Right",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Sneaking.Rig_Medium_MovementAdvanced_Sneaking",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.133
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_T-Pose.Rig_Medium_MovementAdvanced_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementAdvanced_Walking_Backwards.Rig_Medium_MovementAdvanced_Walking_Backwards",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Jump_Full_Long.Rig_Medium_MovementBasic_Jump_Full_Long",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Jump_Full_Short.Rig_Medium_MovementBasic_Jump_Full_Short",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.167
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Jump_Idle.Rig_Medium_MovementBasic_Jump_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Jump_Land.Rig_Medium_MovementBasic_Jump_Land",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Jump_Start.Rig_Medium_MovementBasic_Jump_Start",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Running_A.Rig_Medium_MovementBasic_Running_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Running_B.Rig_Medium_MovementBasic_Running_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_T-Pose.Rig_Medium_MovementBasic_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Walking_A.Rig_Medium_MovementBasic_Walking_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Walking_B.Rig_Medium_MovementBasic_Walking_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.067
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_MovementBasic_Walking_C.Rig_Medium_MovementBasic_Walking_C",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Cheering.Rig_Medium_Simulation_Cheering",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Lie_Down.Rig_Medium_Simulation_Lie_Down",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Lie_Idle.Rig_Medium_Simulation_Lie_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Lie_StandUp.Rig_Medium_Simulation_Lie_StandUp",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Push_Ups.Rig_Medium_Simulation_Push_Ups",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Sit_Chair_Down.Rig_Medium_Simulation_Sit_Chair_Down",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Sit_Chair_Idle.Rig_Medium_Simulation_Sit_Chair_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Sit_Chair_StandUp.Rig_Medium_Simulation_Sit_Chair_StandUp",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.8
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Sit_Floor_Down.Rig_Medium_Simulation_Sit_Floor_Down",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Sit_Floor_Idle.Rig_Medium_Simulation_Sit_Floor_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 4.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Sit_Floor_StandUp.Rig_Medium_Simulation_Sit_Floor_StandUp",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.133
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Sit_Ups.Rig_Medium_Simulation_Sit_Ups",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.733
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_T-Pose.Rig_Medium_Simulation_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Simulation_Waving.Rig_Medium_Simulation_Waving",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.133
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_EXPERIMENTAL_Medium_Transform.Rig_Medium_Special_EXPERIMENTAL_Medium_Transform",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Awaken_Floor.Rig_Medium_Special_Skeletons_Awaken_Floor",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.3
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Awaken_Floor_Long.Rig_Medium_Special_Skeletons_Awaken_Floor_Long",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.833
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Awaken_Standing.Rig_Medium_Special_Skeletons_Awaken_Standing",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Death.Rig_Medium_Special_Skeletons_Death",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Death_Pose.Rig_Medium_Special_Skeletons_Death_Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Death_Resurrect.Rig_Medium_Special_Skeletons_Death_Resurrect",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.7
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Idle.Rig_Medium_Special_Skeletons_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 4.267
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Inactive_Floor_Pose.Rig_Medium_Special_Skeletons_Inactive_Floor_Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Inactive_Standing_Pose.Rig_Medium_Special_Skeletons_Inactive_Standing_Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Spawn_Ground.Rig_Medium_Special_Skeletons_Spawn_Ground",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.567
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Taunt.Rig_Medium_Special_Skeletons_Taunt",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Taunt_Longer.Rig_Medium_Special_Skeletons_Taunt_Longer",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_Skeletons_Walking.Rig_Medium_Special_Skeletons_Walking",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Special_T-Pose.Rig_Medium_Special_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Chop.Rig_Medium_Tools_Chop",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 4.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Chopping.Rig_Medium_Tools_Chopping",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Dig.Rig_Medium_Tools_Dig",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 4.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Digging.Rig_Medium_Tools_Digging",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Fishing_Bite.Rig_Medium_Tools_Fishing_Bite",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.233
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Fishing_Cast.Rig_Medium_Tools_Fishing_Cast",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Fishing_Catch.Rig_Medium_Tools_Fishing_Catch",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.233
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Fishing_Idle.Rig_Medium_Tools_Fishing_Idle",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Fishing_Reeling.Rig_Medium_Tools_Fishing_Reeling",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.6
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Fishing_Struggling.Rig_Medium_Tools_Fishing_Struggling",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.433
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Fishing_Tug.Rig_Medium_Tools_Fishing_Tug",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.9
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Hammer.Rig_Medium_Tools_Hammer",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 4.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Hammering.Rig_Medium_Tools_Hammering",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Holding_A.Rig_Medium_Tools_Holding_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Holding_B.Rig_Medium_Tools_Holding_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Holding_C.Rig_Medium_Tools_Holding_C",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Lockpick.Rig_Medium_Tools_Lockpick",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Lockpicking.Rig_Medium_Tools_Lockpicking",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Pickaxe.Rig_Medium_Tools_Pickaxe",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 6.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Pickaxing.Rig_Medium_Tools_Pickaxing",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.733
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Saw.Rig_Medium_Tools_Saw",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Sawing.Rig_Medium_Tools_Sawing",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_T-Pose.Rig_Medium_Tools_T-Pose",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 0.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Work_A.Rig_Medium_Tools_Work_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.533
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Work_B.Rig_Medium_Tools_Work_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.1
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Work_C.Rig_Medium_Tools_Work_C",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 3.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Working_A.Rig_Medium_Tools_Working_A",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 1.5
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Working_B.Rig_Medium_Tools_Working_B",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.533
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_Tools_Working_C.Rig_Medium_Tools_Working_C",
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "length": 2.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Anim_BatArmature_Bat_Attack.Bat_Bat_Anim_BatArmature_Bat_Attack",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Skeleton.Bat_Bat_Skeleton",
+   "length": 0.875
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Anim_BatArmature_Bat_Attack2.Bat_Bat_Anim_BatArmature_Bat_Attack2",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Skeleton.Bat_Bat_Skeleton",
+   "length": 1.25
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Anim_BatArmature_Bat_Death.Bat_Bat_Anim_BatArmature_Bat_Death",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Skeleton.Bat_Bat_Skeleton",
+   "length": 1.208
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Anim_BatArmature_Bat_Flying.Bat_Bat_Anim_BatArmature_Bat_Flying",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Skeleton.Bat_Bat_Skeleton",
+   "length": 1.25
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Anim_BatArmature_Bat_Hit.Bat_Bat_Anim_BatArmature_Bat_Hit",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Skeleton.Bat_Bat_Skeleton",
+   "length": 1.25
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Anim_BatArmature_Bat_Attack.Bat_Eyes_Anim_BatArmature_Bat_Attack",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Skeleton.Bat_Eyes_Skeleton",
+   "length": 0.875
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Anim_BatArmature_Bat_Attack2.Bat_Eyes_Anim_BatArmature_Bat_Attack2",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Skeleton.Bat_Eyes_Skeleton",
+   "length": 1.25
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Anim_BatArmature_Bat_Death.Bat_Eyes_Anim_BatArmature_Bat_Death",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Skeleton.Bat_Eyes_Skeleton",
+   "length": 1.208
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Anim_BatArmature_Bat_Flying.Bat_Eyes_Anim_BatArmature_Bat_Flying",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Skeleton.Bat_Eyes_Skeleton",
+   "length": 1.25
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Anim_BatArmature_Bat_Hit.Bat_Eyes_Anim_BatArmature_Bat_Hit",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Eyes_Skeleton.Bat_Eyes_Skeleton",
+   "length": 1.25
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Anim_DragonArmature_Dragon_Attack.Dragon_Dragon_Anim_DragonArmature_Dragon_Attack",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+   "length": 0.875
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Anim_DragonArmature_Dragon_Attack2.Dragon_Dragon_Anim_DragonArmature_Dragon_Attack2",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Anim_DragonArmature_Dragon_Death.Dragon_Dragon_Anim_DragonArmature_Dragon_Death",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+   "length": 1.208
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Anim_DragonArmature_Dragon_Flying.Dragon_Dragon_Anim_DragonArmature_Dragon_Flying",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Anim_DragonArmature_Dragon_Hit.Dragon_Dragon_Anim_DragonArmature_Dragon_Hit",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Anim_DragonArmature_Dragon_Attack.Dragon_Eyes_Anim_DragonArmature_Dragon_Attack",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Skeleton.Dragon_Eyes_Skeleton",
+   "length": 0.875
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Anim_DragonArmature_Dragon_Attack2.Dragon_Eyes_Anim_DragonArmature_Dragon_Attack2",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Skeleton.Dragon_Eyes_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Anim_DragonArmature_Dragon_Death.Dragon_Eyes_Anim_DragonArmature_Dragon_Death",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Skeleton.Dragon_Eyes_Skeleton",
+   "length": 1.208
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Anim_DragonArmature_Dragon_Flying.Dragon_Eyes_Anim_DragonArmature_Dragon_Flying",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Skeleton.Dragon_Eyes_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Anim_DragonArmature_Dragon_Hit.Dragon_Eyes_Anim_DragonArmature_Dragon_Hit",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Eyes_Skeleton.Dragon_Eyes_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Anim_SkeletonArmature_Skeleton_Attack.Skeleton_Anim_SkeletonArmature_Skeleton_Attack",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Skeleton.Skeleton_Skeleton",
+   "length": 0.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Anim_SkeletonArmature_Skeleton_Death.Skeleton_Anim_SkeletonArmature_Skeleton_Death",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Skeleton.Skeleton_Skeleton",
+   "length": 0.367
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Anim_SkeletonArmature_Skeleton_Idle.Skeleton_Anim_SkeletonArmature_Skeleton_Idle",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Skeleton.Skeleton_Skeleton",
+   "length": 2.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Anim_SkeletonArmature_Skeleton_Running.Skeleton_Anim_SkeletonArmature_Skeleton_Running",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Skeleton.Skeleton_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Anim_SkeletonArmature_Skeleton_Spawn.Skeleton_Anim_SkeletonArmature_Skeleton_Spawn",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Skeleton.Skeleton_Skeleton",
+   "length": 2.9
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Anim_Armature_Slime_Attack.Slime_Anim_Armature_Slime_Attack",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Skeleton.Slime_Skeleton",
+   "length": 0.625
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Anim_Armature_Slime_Death.Slime_Anim_Armature_Slime_Death",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Skeleton.Slime_Skeleton",
+   "length": 0.417
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Anim_Armature_Slime_Idle.Slime_Anim_Armature_Slime_Idle",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Skeleton.Slime_Skeleton",
+   "length": 2.5
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Anim_Armature_Slime_Walk.Slime_Anim_Armature_Slime_Walk",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Skeleton.Slime_Skeleton",
+   "length": 0.833
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_A_TPose.UAL1_Standard_Anim_Armature_A_TPose",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.5
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Crouch_Fwd_Loop.UAL1_Standard_Anim_Armature_Crouch_Fwd_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Crouch_Idle_Loop.UAL1_Standard_Anim_Armature_Crouch_Idle_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Dance_Loop.UAL1_Standard_Anim_Armature_Dance_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Death01.UAL1_Standard_Anim_Armature_Death01",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.4
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Driving_Loop.UAL1_Standard_Anim_Armature_Driving_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Fixing_Kneeling.UAL1_Standard_Anim_Armature_Fixing_Kneeling",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 5.2
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Hit_Chest.UAL1_Standard_Anim_Armature_Hit_Chest",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Hit_Head.UAL1_Standard_Anim_Armature_Hit_Head",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.433
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Idle_Loop.UAL1_Standard_Anim_Armature_Idle_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.5
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Idle_Talking_Loop.UAL1_Standard_Anim_Armature_Idle_Talking_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Idle_Torch_Loop.UAL1_Standard_Anim_Armature_Idle_Torch_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.267
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Interact.UAL1_Standard_Anim_Armature_Interact",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Jog_Fwd_Loop.UAL1_Standard_Anim_Armature_Jog_Fwd_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Jump_Land.UAL1_Standard_Anim_Armature_Jump_Land",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.267
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Jump_Loop.UAL1_Standard_Anim_Armature_Jump_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.5
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Jump_Start.UAL1_Standard_Anim_Armature_Jump_Start",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_PickUp_Table.UAL1_Standard_Anim_Armature_PickUp_Table",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.833
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Pistol_Aim_Down.UAL1_Standard_Anim_Armature_Pistol_Aim_Down",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.167
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Pistol_Aim_Neutral.UAL1_Standard_Anim_Armature_Pistol_Aim_Neutral",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.167
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Pistol_Aim_Up.UAL1_Standard_Anim_Armature_Pistol_Aim_Up",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.167
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Pistol_Idle_Loop.UAL1_Standard_Anim_Armature_Pistol_Idle_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Pistol_Reload.UAL1_Standard_Anim_Armature_Pistol_Reload",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Pistol_Shoot.UAL1_Standard_Anim_Armature_Pistol_Shoot",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.633
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Punch_Cross.UAL1_Standard_Anim_Armature_Punch_Cross",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.0
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Punch_Jab.UAL1_Standard_Anim_Armature_Punch_Jab",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.867
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Push_Loop.UAL1_Standard_Anim_Armature_Push_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Roll.UAL1_Standard_Anim_Armature_Roll",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.467
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Sitting_Enter.UAL1_Standard_Anim_Armature_Sitting_Enter",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.3
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Sitting_Exit.UAL1_Standard_Anim_Armature_Sitting_Exit",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.033
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Sitting_Idle_Loop.UAL1_Standard_Anim_Armature_Sitting_Idle_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Sitting_Talking_Loop.UAL1_Standard_Anim_Armature_Sitting_Talking_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.933
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Spell_Simple_Enter.UAL1_Standard_Anim_Armature_Spell_Simple_Enter",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.533
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Spell_Simple_Exit.UAL1_Standard_Anim_Armature_Spell_Simple_Exit",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.433
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Spell_Simple_Idle_Loop.UAL1_Standard_Anim_Armature_Spell_Simple_Idle_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 2.1
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Spell_Simple_Shoot.UAL1_Standard_Anim_Armature_Spell_Simple_Shoot",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.5
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Sprint_Loop.UAL1_Standard_Anim_Armature_Sprint_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 0.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Swim_Fwd_Loop.UAL1_Standard_Anim_Armature_Swim_Fwd_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Swim_Idle_Loop.UAL1_Standard_Anim_Armature_Swim_Idle_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 3.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Sword_Attack.UAL1_Standard_Anim_Armature_Sword_Attack",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.533
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Sword_Idle.UAL1_Standard_Anim_Armature_Sword_Idle",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.667
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Walk_Formal_Loop.UAL1_Standard_Anim_Armature_Walk_Formal_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.333
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Walk_Loop.UAL1_Standard_Anim_Armature_Walk_Loop",
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "length": 1.333
+  }
+ ],
+ "static_meshes": [
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/chest.chest",
+   "bounds": {
+    "origin": [
+     0.0,
+     2.3,
+     65.0
+    ],
+    "size": [
+     170.0,
+     144.6,
+     130.0
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/chest_gold.chest_gold",
+   "bounds": {
+    "origin": [
+     0.0,
+     2.3,
+     65.0
+    ],
+    "size": [
+     170.0,
+     144.6,
+     130.0
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/column.column",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     70.0
+    ],
+    "size": [
+     70.0,
+     70.0,
+     140.0
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/floor_tile_extralarge_grates.floor_tile_extralarge_grates",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     -41.5
+    ],
+    "size": [
+     800.0,
+     800.0,
+     113.0
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/pillar.pillar",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.0,
+     200.0
+    ],
+    "size": [
+     150.0,
+     150.0,
+     400.0
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/pillar_decorated.pillar_decorated",
+   "bounds": {
+    "origin": [
+     0.0,
+     10.5,
+     200.0
+    ],
+    "size": [
+     223.2,
+     171.0,
+     400.0
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/rubble_large.rubble_large",
+   "bounds": {
+    "origin": [
+     -0.4,
+     0.6,
+     174.8
+    ],
+    "size": [
+     812.9,
+     318.3,
+     349.6
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Dungeon/torch_lit.torch_lit",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     16.8
+    ],
+    "size": [
+     55.0,
+     55.0,
+     112.6
+    ]
+   },
+   "slots": [
+    "texture"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_1_A_Color1.Bush_1_A_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     11.0
+    ],
+    "size": [
+     26.7,
+     23.4,
+     22.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_1_B_Color1.Bush_1_B_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     23.0
+    ],
+    "size": [
+     72.2,
+     72.2,
+     48.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_1_C_Color1.Bush_1_C_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     39.2
+    ],
+    "size": [
+     120.4,
+     120.4,
+     80.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_1_D_Color1.Bush_1_D_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     48.2
+    ],
+    "size": [
+     156.7,
+     156.7,
+     99.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_1_E_Color1.Bush_1_E_Color1",
+   "bounds": {
+    "origin": [
+     -4.4,
+     5.2,
+     39.2
+    ],
+    "size": [
+     157.5,
+     131.7,
+     80.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_1_F_Color1.Bush_1_F_Color1",
+   "bounds": {
+    "origin": [
+     7.7,
+     -13.2,
+     48.2
+    ],
+    "size": [
+     228.3,
+     187.9,
+     99.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_1_G_Color1.Bush_1_G_Color1",
+   "bounds": {
+    "origin": [
+     -7.9,
+     0.8,
+     48.2
+    ],
+    "size": [
+     310.4,
+     174.8,
+     99.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_2_A_Color1.Bush_2_A_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     26.4
+    ],
+    "size": [
+     52.8,
+     52.8,
+     52.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_2_B_Color1.Bush_2_B_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     42.9
+    ],
+    "size": [
+     85.8,
+     85.8,
+     85.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_2_C_Color1.Bush_2_C_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     66.0
+    ],
+    "size": [
+     132.0,
+     132.0,
+     132.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_2_D_Color1.Bush_2_D_Color1",
+   "bounds": {
+    "origin": [
+     -3.7,
+     -0.0,
+     42.9
+    ],
+    "size": [
+     157.2,
+     101.8,
+     85.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_2_E_Color1.Bush_2_E_Color1",
+   "bounds": {
+    "origin": [
+     4.9,
+     -7.6,
+     66.6
+    ],
+    "size": [
+     234.8,
+     200.6,
+     133.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_2_F_Color1.Bush_2_F_Color1",
+   "bounds": {
+    "origin": [
+     8.9,
+     4.8,
+     89.6
+    ],
+    "size": [
+     200.7,
+     159.4,
+     179.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_3_A_Color1.Bush_3_A_Color1",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.0,
+     21.7
+    ],
+    "size": [
+     103.3,
+     103.3,
+     48.5
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_3_B_Color1.Bush_3_B_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     37.6
+    ],
+    "size": [
+     168.3,
+     168.3,
+     80.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_3_C_Color1.Bush_3_C_Color1",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.0,
+     54.9
+    ],
+    "size": [
+     249.0,
+     249.0,
+     115.1
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_4_A_Color1.Bush_4_A_Color1",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.0,
+     21.7
+    ],
+    "size": [
+     57.7,
+     57.7,
+     43.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_4_B_Color1.Bush_4_B_Color1",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.0,
+     36.9
+    ],
+    "size": [
+     99.1,
+     99.1,
+     74.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_4_C_Color1.Bush_4_C_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     64.5
+    ],
+    "size": [
+     158.1,
+     158.1,
+     130.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_4_D_Color1.Bush_4_D_Color1",
+   "bounds": {
+    "origin": [
+     -5.1,
+     -2.4,
+     36.9
+    ],
+    "size": [
+     174.1,
+     128.7,
+     74.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_4_E_Color1.Bush_4_E_Color1",
+   "bounds": {
+    "origin": [
+     -12.1,
+     -1.9,
+     64.5
+    ],
+    "size": [
+     269.6,
+     227.9,
+     130.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Bush_4_F_Color1.Bush_4_F_Color1",
+   "bounds": {
+    "origin": [
+     -2.9,
+     10.6,
+     64.5
+    ],
+    "size": [
+     339.2,
+     213.9,
+     130.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_A_Color1.Grass_1_A_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.2,
+     26.0
+    ],
+    "size": [
+     33.9,
+     15.2,
+     55.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_A_Singlesided_Color1.Grass_1_A_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -1.9,
+     26.0
+    ],
+    "size": [
+     28.7,
+     12.7,
+     55.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_B_Color1.Grass_1_B_Color1",
+   "bounds": {
+    "origin": [
+     -1.3,
+     -5.9,
+     21.2
+    ],
+    "size": [
+     50.5,
+     55.6,
+     53.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_B_Singlesided_Color1.Grass_1_B_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     -1.4,
+     -7.7,
+     21.4
+    ],
+    "size": [
+     51.2,
+     53.3,
+     52.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_C_Color1.Grass_1_C_Color1",
+   "bounds": {
+    "origin": [
+     -1.8,
+     -2.6,
+     25.5
+    ],
+    "size": [
+     75.2,
+     71.7,
+     58.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_C_Singlesided_Color1.Grass_1_C_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     -0.5,
+     -2.6,
+     25.6
+    ],
+    "size": [
+     73.4,
+     72.5,
+     58.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_D_Color1.Grass_1_D_Color1",
+   "bounds": {
+    "origin": [
+     4.0,
+     -2.2,
+     25.2
+    ],
+    "size": [
+     108.1,
+     117.8,
+     58.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_D_Singlesided_Color1.Grass_1_D_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     3.1,
+     -2.3,
+     25.4
+    ],
+    "size": [
+     104.2,
+     118.6,
+     58.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_Mesh.Grass_1_Mesh",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.2,
+     26.0
+    ],
+    "size": [
+     33.9,
+     15.2,
+     55.9
+    ]
+   },
+   "slots": [
+    "WorldGridMaterial"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_1_SingleSided_Mesh.Grass_1_SingleSided_Mesh",
+   "bounds": {
+    "origin": [
+     0.0,
+     -1.9,
+     26.0
+    ],
+    "size": [
+     28.7,
+     12.7,
+     55.9
+    ]
+   },
+   "slots": [
+    "WorldGridMaterial"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_A_Color1.Grass_2_A_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -4.7,
+     42.8
+    ],
+    "size": [
+     15.5,
+     25.4,
+     91.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_A_Singlesided_Color1.Grass_2_A_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -4.7,
+     42.8
+    ],
+    "size": [
+     15.5,
+     22.7,
+     91.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_B_Color1.Grass_2_B_Color1",
+   "bounds": {
+    "origin": [
+     -1.2,
+     -7.5,
+     42.8
+    ],
+    "size": [
+     40.3,
+     39.7,
+     91.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_B_Singlesided_Color1.Grass_2_B_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     -1.1,
+     -7.2,
+     42.8
+    ],
+    "size": [
+     38.4,
+     37.8,
+     91.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_C_Color1.Grass_2_C_Color1",
+   "bounds": {
+    "origin": [
+     4.5,
+     -5.6,
+     42.0
+    ],
+    "size": [
+     89.6,
+     75.7,
+     93.5
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_C_Singlesided_Color1.Grass_2_C_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     4.4,
+     -5.5,
+     42.1
+    ],
+    "size": [
+     87.2,
+     73.8,
+     93.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_D_Color1.Grass_2_D_Color1",
+   "bounds": {
+    "origin": [
+     -2.1,
+     -2.9,
+     42.0
+    ],
+    "size": [
+     110.4,
+     136.6,
+     93.5
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_D_Singlesided_Color1.Grass_2_D_Singlesided_Color1",
+   "bounds": {
+    "origin": [
+     -2.1,
+     -2.7,
+     42.1
+    ],
+    "size": [
+     108.3,
+     134.3,
+     93.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_Mesh.Grass_2_Mesh",
+   "bounds": {
+    "origin": [
+     0.0,
+     -4.7,
+     42.8
+    ],
+    "size": [
+     15.5,
+     25.4,
+     91.9
+    ]
+   },
+   "slots": [
+    "WorldGridMaterial"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Grass_2_SingleSided_Mesh.Grass_2_SingleSided_Mesh",
+   "bounds": {
+    "origin": [
+     0.0,
+     -4.7,
+     42.8
+    ],
+    "size": [
+     15.5,
+     22.7,
+     91.9
+    ]
+   },
+   "slots": [
+    "WorldGridMaterial"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_A_Color1.Rock_1_A_Color1",
+   "bounds": {
+    "origin": [
+     -3.1,
+     -0.0,
+     27.0
+    ],
+    "size": [
+     57.8,
+     60.8,
+     54.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_B_Color1.Rock_1_B_Color1",
+   "bounds": {
+    "origin": [
+     -10.9,
+     -1.8,
+     27.0
+    ],
+    "size": [
+     55.1,
+     57.8,
+     54.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_C_Color1.Rock_1_C_Color1",
+   "bounds": {
+    "origin": [
+     3.4,
+     -3.6,
+     27.0
+    ],
+    "size": [
+     51.9,
+     60.5,
+     54.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_D_Color1.Rock_1_D_Color1",
+   "bounds": {
+    "origin": [
+     7.7,
+     -4.6,
+     56.5
+    ],
+    "size": [
+     92.7,
+     115.7,
+     113.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_E_Color1.Rock_1_E_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -11.0,
+     56.5
+    ],
+    "size": [
+     100.0,
+     108.5,
+     113.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_F_Color1.Rock_1_F_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     56.5
+    ],
+    "size": [
+     100.0,
+     86.6,
+     113.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_G_Color1.Rock_1_G_Color1",
+   "bounds": {
+    "origin": [
+     -27.2,
+     9.9,
+     93.4
+    ],
+    "size": [
+     174.5,
+     165.0,
+     186.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_H_Color1.Rock_1_H_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     93.4
+    ],
+    "size": [
+     153.2,
+     153.2,
+     186.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_I_Color1.Rock_1_I_Color1",
+   "bounds": {
+    "origin": [
+     -5.3,
+     4.8,
+     93.4
+    ],
+    "size": [
+     160.5,
+     199.9,
+     186.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_J_Color1.Rock_1_J_Color1",
+   "bounds": {
+    "origin": [
+     -53.0,
+     16.1,
+     167.8
+    ],
+    "size": [
+     339.1,
+     375.7,
+     335.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_K_Color1.Rock_1_K_Color1",
+   "bounds": {
+    "origin": [
+     -22.9,
+     -3.7,
+     182.4
+    ],
+    "size": [
+     368.9,
+     313.0,
+     364.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_L_Color1.Rock_1_L_Color1",
+   "bounds": {
+    "origin": [
+     -18.0,
+     -23.3,
+     170.0
+    ],
+    "size": [
+     329.4,
+     262.2,
+     339.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_M_Color1.Rock_1_M_Color1",
+   "bounds": {
+    "origin": [
+     -22.6,
+     -14.5,
+     175.8
+    ],
+    "size": [
+     390.5,
+     271.1,
+     351.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_N_Color1.Rock_1_N_Color1",
+   "bounds": {
+    "origin": [
+     -1.5,
+     -23.2,
+     224.9
+    ],
+    "size": [
+     230.5,
+     224.3,
+     449.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_O_Color1.Rock_1_O_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     228.8
+    ],
+    "size": [
+     211.0,
+     211.0,
+     457.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_P_Color1.Rock_1_P_Color1",
+   "bounds": {
+    "origin": [
+     -19.0,
+     -0.4,
+     200.3
+    ],
+    "size": [
+     220.8,
+     183.8,
+     400.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_1_Q_Color1.Rock_1_Q_Color1",
+   "bounds": {
+    "origin": [
+     -12.1,
+     -9.7,
+     213.9
+    ],
+    "size": [
+     221.6,
+     279.7,
+     427.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_A_Color1.Rock_2_A_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     10.8
+    ],
+    "size": [
+     21.6,
+     21.6,
+     21.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_B_Color1.Rock_2_B_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     32.3
+    ],
+    "size": [
+     63.0,
+     63.0,
+     64.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_C_Color1.Rock_2_C_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     66.3
+    ],
+    "size": [
+     129.5,
+     129.5,
+     132.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_D_Color1.Rock_2_D_Color1",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     87.0
+    ],
+    "size": [
+     170.9,
+     170.9,
+     174.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_E_Color1.Rock_2_E_Color1",
+   "bounds": {
+    "origin": [
+     0.3,
+     27.2,
+     143.1
+    ],
+    "size": [
+     316.8,
+     330.7,
+     286.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_F_Color1.Rock_2_F_Color1",
+   "bounds": {
+    "origin": [
+     -38.1,
+     0.0,
+     143.1
+    ],
+    "size": [
+     414.3,
+     286.9,
+     286.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_G_Color1.Rock_2_G_Color1",
+   "bounds": {
+    "origin": [
+     20.4,
+     -4.4,
+     159.8
+    ],
+    "size": [
+     309.3,
+     372.9,
+     319.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_2_H_Color1.Rock_2_H_Color1",
+   "bounds": {
+    "origin": [
+     43.3,
+     24.0,
+     137.8
+    ],
+    "size": [
+     369.7,
+     331.1,
+     275.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_A_Color1.Rock_3_A_Color1",
+   "bounds": {
+    "origin": [
+     -5.1,
+     -1.1,
+     -3.6
+    ],
+    "size": [
+     95.6,
+     80.7,
+     85.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_B_Color1.Rock_3_B_Color1",
+   "bounds": {
+    "origin": [
+     -1.0,
+     0.5,
+     -1.2
+    ],
+    "size": [
+     81.9,
+     84.7,
+     102.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_C_Color1.Rock_3_C_Color1",
+   "bounds": {
+    "origin": [
+     -4.0,
+     2.9,
+     -3.5
+    ],
+    "size": [
+     80.5,
+     86.0,
+     96.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_D_Color1.Rock_3_D_Color1",
+   "bounds": {
+    "origin": [
+     -3.5,
+     -1.0,
+     -2.7
+    ],
+    "size": [
+     93.3,
+     79.4,
+     97.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_E_Color1.Rock_3_E_Color1",
+   "bounds": {
+    "origin": [
+     1.6,
+     0.7,
+     5.2
+    ],
+    "size": [
+     114.5,
+     118.1,
+     128.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_F_Color1.Rock_3_F_Color1",
+   "bounds": {
+    "origin": [
+     1.8,
+     0.4,
+     -0.0
+    ],
+    "size": [
+     108.8,
+     118.8,
+     117.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_G_Color1.Rock_3_G_Color1",
+   "bounds": {
+    "origin": [
+     -2.5,
+     -2.3,
+     12.7
+    ],
+    "size": [
+     186.2,
+     173.4,
+     200.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_H_Color1.Rock_3_H_Color1",
+   "bounds": {
+    "origin": [
+     -2.2,
+     -3.0,
+     5.3
+    ],
+    "size": [
+     195.5,
+     175.9,
+     205.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_I_Color1.Rock_3_I_Color1",
+   "bounds": {
+    "origin": [
+     2.1,
+     11.7,
+     3.1
+    ],
+    "size": [
+     192.2,
+     164.3,
+     210.9
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_J_Color1.Rock_3_J_Color1",
+   "bounds": {
+    "origin": [
+     8.1,
+     3.9,
+     3.0
+    ],
+    "size": [
+     197.3,
+     173.6,
+     189.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_K_Color1.Rock_3_K_Color1",
+   "bounds": {
+    "origin": [
+     1.7,
+     -10.9,
+     10.2
+    ],
+    "size": [
+     260.8,
+     259.0,
+     222.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_L_Color1.Rock_3_L_Color1",
+   "bounds": {
+    "origin": [
+     -14.8,
+     -8.9,
+     8.8
+    ],
+    "size": [
+     261.8,
+     255.9,
+     226.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_M_Color1.Rock_3_M_Color1",
+   "bounds": {
+    "origin": [
+     21.9,
+     -3.1,
+     16.4
+    ],
+    "size": [
+     343.4,
+     280.9,
+     360.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_N_Color1.Rock_3_N_Color1",
+   "bounds": {
+    "origin": [
+     4.3,
+     -11.6,
+     17.1
+    ],
+    "size": [
+     342.5,
+     298.5,
+     352.6
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_O_Color1.Rock_3_O_Color1",
+   "bounds": {
+    "origin": [
+     27.1,
+     -2.3,
+     31.0
+    ],
+    "size": [
+     347.6,
+     293.3,
+     347.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_P_Color1.Rock_3_P_Color1",
+   "bounds": {
+    "origin": [
+     -10.0,
+     3.4,
+     9.9
+    ],
+    "size": [
+     329.0,
+     287.4,
+     368.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_Q_Color1.Rock_3_Q_Color1",
+   "bounds": {
+    "origin": [
+     33.0,
+     8.1,
+     23.4
+    ],
+    "size": [
+     465.0,
+     447.8,
+     371.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Rock_3_R_Color1.Rock_3_R_Color1",
+   "bounds": {
+    "origin": [
+     40.3,
+     5.4,
+     21.5
+    ],
+    "size": [
+     516.3,
+     421.5,
+     384.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_1_A_Color1.Tree_1_A_Color1",
+   "bounds": {
+    "origin": [
+     -34.4,
+     0.0,
+     181.9
+    ],
+    "size": [
+     318.1,
+     325.1,
+     416.1
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_1_B_Color1.Tree_1_B_Color1",
+   "bounds": {
+    "origin": [
+     21.4,
+     -0.0,
+     212.4
+    ],
+    "size": [
+     400.7,
+     344.5,
+     493.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_1_C_Color1.Tree_1_C_Color1",
+   "bounds": {
+    "origin": [
+     60.0,
+     0.0,
+     351.5
+    ],
+    "size": [
+     669.1,
+     575.3,
+     781.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_2_A_Color1.Tree_2_A_Color1",
+   "bounds": {
+    "origin": [
+     -34.1,
+     -21.4,
+     196.4
+    ],
+    "size": [
+     260.0,
+     200.0,
+     467.5
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_2_B_Color1.Tree_2_B_Color1",
+   "bounds": {
+    "origin": [
+     23.5,
+     32.9,
+     267.6
+    ],
+    "size": [
+     370.0,
+     210.0,
+     604.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_2_C_Color1.Tree_2_C_Color1",
+   "bounds": {
+    "origin": [
+     -21.2,
+     -18.9,
+     306.7
+    ],
+    "size": [
+     460.0,
+     340.0,
+     692.0
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_2_D_Color1.Tree_2_D_Color1",
+   "bounds": {
+    "origin": [
+     -8.1,
+     -37.4,
+     365.1
+    ],
+    "size": [
+     474.0,
+     403.4,
+     808.8
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_2_E_Color1.Tree_2_E_Color1",
+   "bounds": {
+    "origin": [
+     8.1,
+     6.0,
+     396.0
+    ],
+    "size": [
+     605.1,
+     567.7,
+     879.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_3_A_Color1.Tree_3_A_Color1",
+   "bounds": {
+    "origin": [
+     -0.6,
+     -0.0,
+     149.2
+    ],
+    "size": [
+     309.3,
+     309.3,
+     350.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_3_B_Color1.Tree_3_B_Color1",
+   "bounds": {
+    "origin": [
+     -2.7,
+     -0.0,
+     183.5
+    ],
+    "size": [
+     412.9,
+     412.9,
+     435.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_3_C_Color1.Tree_3_C_Color1",
+   "bounds": {
+    "origin": [
+     -42.3,
+     43.5,
+     250.4
+    ],
+    "size": [
+     563.2,
+     462.5,
+     579.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_4_A_Color1.Tree_4_A_Color1",
+   "bounds": {
+    "origin": [
+     4.4,
+     -1.8,
+     229.5
+    ],
+    "size": [
+     200.7,
+     200.4,
+     527.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_4_B_Color1.Tree_4_B_Color1",
+   "bounds": {
+    "origin": [
+     4.4,
+     -21.1,
+     309.5
+    ],
+    "size": [
+     257.4,
+     227.0,
+     694.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_4_C_Color1.Tree_4_C_Color1",
+   "bounds": {
+    "origin": [
+     13.7,
+     -11.3,
+     503.0
+    ],
+    "size": [
+     373.5,
+     286.9,
+     1077.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_Bare_1_A_Color1.Tree_Bare_1_A_Color1",
+   "bounds": {
+    "origin": [
+     5.2,
+     -7.7,
+     116.7
+    ],
+    "size": [
+     112.9,
+     103.4,
+     285.7
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_Bare_1_B_Color1.Tree_Bare_1_B_Color1",
+   "bounds": {
+    "origin": [
+     53.8,
+     -26.7,
+     128.4
+    ],
+    "size": [
+     196.5,
+     145.1,
+     325.1
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_Bare_1_C_Color1.Tree_Bare_1_C_Color1",
+   "bounds": {
+    "origin": [
+     50.2,
+     -35.8,
+     223.5
+    ],
+    "size": [
+     373.7,
+     207.4,
+     525.5
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_Bare_2_A_Color1.Tree_Bare_2_A_Color1",
+   "bounds": {
+    "origin": [
+     -9.4,
+     9.1,
+     156.3
+    ],
+    "size": [
+     119.6,
+     60.0,
+     384.3
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_Bare_2_B_Color1.Tree_Bare_2_B_Color1",
+   "bounds": {
+    "origin": [
+     -6.2,
+     9.8,
+     241.2
+    ],
+    "size": [
+     178.8,
+     66.4,
+     554.2
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Forest/Tree_Bare_2_C_Color1.Tree_Bare_2_C_Color1",
+   "bounds": {
+    "origin": [
+     -4.7,
+     -5.3,
+     334.4
+    ],
+    "size": [
+     157.8,
+     110.4,
+     761.4
+    ]
+   },
+   "slots": [
+    "forest"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/arrow_bow.arrow_bow",
+   "bounds": {
+    "origin": [
+     -0.0,
+     -1.1,
+     -2.4
+    ],
+    "size": [
+     16.3,
+     126.1,
+     14.2
+    ]
+   },
+   "slots": [
+    "ranger"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/arrow_bow_bundle.arrow_bow_bundle",
+   "bounds": {
+    "origin": [
+     -0.7,
+     1.5,
+     5.8
+    ],
+    "size": [
+     43.8,
+     43.0,
+     109.7
+    ]
+   },
+   "slots": [
+    "ranger"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/arrow_crossbow.arrow_crossbow",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.9,
+     1.7
+    ],
+    "size": [
+     11.7,
+     74.9,
+     10.2
+    ]
+   },
+   "slots": [
+    "rogue"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/arrow_crossbow_bundle.arrow_crossbow_bundle",
+   "bounds": {
+    "origin": [
+     -0.5,
+     1.0,
+     3.9
+    ],
+    "size": [
+     29.2,
+     28.7,
+     73.2
+    ]
+   },
+   "slots": [
+    "rogue"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/axe_1handed.axe_1handed",
+   "bounds": {
+    "origin": [
+     -23.2,
+     0.0,
+     34.9
+    ],
+    "size": [
+     71.4,
+     18.5,
+     124.4
+    ]
+   },
+   "slots": [
+    "barbarian"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/axe_2handed.axe_2handed",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.0,
+     42.9
+    ],
+    "size": [
+     124.0,
+     26.2,
+     172.5
+    ]
+   },
+   "slots": [
+    "barbarian"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/bow.bow",
+   "bounds": {
+    "origin": [
+     -11.9,
+     0.0,
+     -0.0
+    ],
+    "size": [
+     49.4,
+     198.4,
+     15.6
+    ]
+   },
+   "slots": [
+    "ranger"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/bow_withString.bow_withString",
+   "bounds": {
+    "origin": [
+     -11.9,
+     0.0,
+     -0.0
+    ],
+    "size": [
+     49.4,
+     198.4,
+     15.6
+    ]
+   },
+   "slots": [
+    "ranger"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/crossbow_1handed.crossbow_1handed",
+   "bounds": {
+    "origin": [
+     0.1,
+     33.3,
+     3.2
+    ],
+    "size": [
+     91.1,
+     122.2,
+     40.6
+    ]
+   },
+   "slots": [
+    "rogue"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/crossbow_2handed.crossbow_2handed",
+   "bounds": {
+    "origin": [
+     0.0,
+     44.3,
+     6.8
+    ],
+    "size": [
+     122.3,
+     144.1,
+     47.9
+    ]
+   },
+   "slots": [
+    "rogue"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/dagger.dagger",
+   "bounds": {
+    "origin": [
+     0.9,
+     -0.0,
+     37.8
+    ],
+    "size": [
+     25.9,
+     15.2,
+     120.6
+    ]
+   },
+   "slots": [
+    "rogue"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/mug_empty.mug_empty",
+   "bounds": {
+    "origin": [
+     6.9,
+     -0.0,
+     0.5
+    ],
+    "size": [
+     53.4,
+     39.6,
+     48.7
+    ]
+   },
+   "slots": [
+    "barbarian"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/mug_full.mug_full",
+   "bounds": {
+    "origin": [
+     6.9,
+     -0.0,
+     3.5
+    ],
+    "size": [
+     53.4,
+     39.6,
+     54.8
+    ]
+   },
+   "slots": [
+    "barbarian"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/quiver.quiver",
+   "bounds": {
+    "origin": [
+     0.0,
+     2.4,
+     -4.4
+    ],
+    "size": [
+     30.5,
+     19.4,
+     92.9
+    ]
+   },
+   "slots": [
+    "rogue"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_badge.shield_badge",
+   "bounds": {
+    "origin": [
+     0.0,
+     -2.2,
+     -2.9
+    ],
+    "size": [
+     88.3,
+     24.6,
+     102.2
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_badge_color.shield_badge_color",
+   "bounds": {
+    "origin": [
+     0.0,
+     -2.2,
+     -2.9
+    ],
+    "size": [
+     88.3,
+     24.6,
+     102.2
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_round.shield_round",
+   "bounds": {
+    "origin": [
+     -0.0,
+     2.1,
+     -0.0
+    ],
+    "size": [
+     88.3,
+     33.2,
+     88.3
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_round_barbarian.shield_round_barbarian",
+   "bounds": {
+    "origin": [
+     0.0,
+     2.1,
+     -0.0
+    ],
+    "size": [
+     88.3,
+     33.2,
+     88.3
+    ]
+   },
+   "slots": [
+    "barbarian"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_round_color.shield_round_color",
+   "bounds": {
+    "origin": [
+     0.0,
+     2.1,
+     -0.0
+    ],
+    "size": [
+     88.3,
+     33.2,
+     88.3
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_spikes.shield_spikes",
+   "bounds": {
+    "origin": [
+     0.0,
+     8.5,
+     -3.7
+    ],
+    "size": [
+     100.7,
+     46.0,
+     103.7
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_spikes_color.shield_spikes_color",
+   "bounds": {
+    "origin": [
+     0.0,
+     8.5,
+     -3.7
+    ],
+    "size": [
+     100.7,
+     46.0,
+     103.7
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_square.shield_square",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.6,
+     0.0
+    ],
+    "size": [
+     88.3,
+     30.1,
+     119.3
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/shield_square_color.shield_square_color",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.6,
+     0.0
+    ],
+    "size": [
+     88.3,
+     30.1,
+     119.3
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Arrow.Skeleton_Arrow",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.7,
+     -0.9
+    ],
+    "size": [
+     11.7,
+     10.2,
+     74.9
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Arrow_Broken.Skeleton_Arrow_Broken",
+   "bounds": {
+    "origin": [
+     12.5,
+     -0.0,
+     -4.0
+    ],
+    "size": [
+     31.8,
+     11.7,
+     68.5
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Arrow_Broken_Half.Skeleton_Arrow_Broken_Half",
+   "bounds": {
+    "origin": [
+     13.4,
+     -0.0,
+     29.2
+    ],
+    "size": [
+     30.0,
+     11.7,
+     58.5
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Arrow_Half.Skeleton_Arrow_Half",
+   "bounds": {
+    "origin": [
+     -0.0,
+     1.7,
+     18.3
+    ],
+    "size": [
+     11.7,
+     10.2,
+     36.5
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Axe.Skeleton_Axe",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     37.5
+    ],
+    "size": [
+     98.9,
+     28.2,
+     125.2
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Blade.Skeleton_Blade",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     41.9
+    ],
+    "size": [
+     57.3,
+     22.2,
+     149.7
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Crossbow.Skeleton_Crossbow",
+   "bounds": {
+    "origin": [
+     0.0,
+     43.2,
+     8.3
+    ],
+    "size": [
+     111.1,
+     141.9,
+     50.8
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Quiver.Skeleton_Quiver",
+   "bounds": {
+    "origin": [
+     0.0,
+     2.1,
+     5.9
+    ],
+    "size": [
+     30.5,
+     22.0,
+     92.9
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Shield_Large_A.Skeleton_Shield_Large_A",
+   "bounds": {
+    "origin": [
+     0.2,
+     1.2,
+     -0.0
+    ],
+    "size": [
+     87.7,
+     36.2,
+     113.5
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Shield_Large_B.Skeleton_Shield_Large_B",
+   "bounds": {
+    "origin": [
+     0.2,
+     2.4,
+     -0.0
+    ],
+    "size": [
+     87.7,
+     38.7,
+     113.5
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Shield_Small_A.Skeleton_Shield_Small_A",
+   "bounds": {
+    "origin": [
+     -0.0,
+     3.3,
+     0.0
+    ],
+    "size": [
+     83.2,
+     15.6,
+     83.2
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Shield_Small_B.Skeleton_Shield_Small_B",
+   "bounds": {
+    "origin": [
+     -0.0,
+     20.8,
+     0.0
+    ],
+    "size": [
+     83.2,
+     50.6,
+     83.2
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/Skeleton_Staff.Skeleton_Staff",
+   "bounds": {
+    "origin": [
+     -15.9,
+     0.8,
+     20.5
+    ],
+    "size": [
+     59.8,
+     75.3,
+     210.2
+    ]
+   },
+   "slots": [
+    "skeleton"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/smokebomb.smokebomb",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     4.0
+    ],
+    "size": [
+     38.3,
+     36.4,
+     42.3
+    ]
+   },
+   "slots": [
+    "rogue"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/spellbook_closed.spellbook_closed",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.2,
+     0.0
+    ],
+    "size": [
+     29.3,
+     42.7,
+     57.5
+    ]
+   },
+   "slots": [
+    "mage"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/spellbook_open.spellbook_open",
+   "bounds": {
+    "origin": [
+     0.0,
+     2.3,
+     -0.0
+    ],
+    "size": [
+     82.8,
+     22.2,
+     56.9
+    ]
+   },
+   "slots": [
+    "mage"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/staff.staff",
+   "bounds": {
+    "origin": [
+     4.3,
+     -0.0,
+     17.7
+    ],
+    "size": [
+     57.6,
+     29.2,
+     215.5
+    ]
+   },
+   "slots": [
+    "mage"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/sword_1handed.sword_1handed",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     52.2
+    ],
+    "size": [
+     50.3,
+     13.1,
+     177.5
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/sword_2handed.sword_2handed",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     78.2
+    ],
+    "size": [
+     83.9,
+     24.8,
+     236.6
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/sword_2handed_color.sword_2handed_color",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     78.2
+    ],
+    "size": [
+     83.9,
+     24.8,
+     236.6
+    ]
+   },
+   "slots": [
+    "knight"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/KayKit/Props/wand.wand",
+   "bounds": {
+    "origin": [
+     -0.0,
+     0.0,
+     21.7
+    ],
+    "size": [
+     16.1,
+     16.1,
+     96.6
+    ]
+   },
+   "slots": [
+    "mage"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Bush_Common.Bush_Common",
+   "bounds": {
+    "origin": [
+     3.4,
+     0.8,
+     55.6
+    ],
+    "size": [
+     191.5,
+     196.5,
+     158.2
+    ]
+   },
+   "slots": [
+    "Leaves_TwistedTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Bush_Common_Flowers.Bush_Common_Flowers",
+   "bounds": {
+    "origin": [
+     3.4,
+     0.8,
+     55.6
+    ],
+    "size": [
+     191.5,
+     196.5,
+     158.2
+    ]
+   },
+   "slots": [
+    "Leaves_NormalTree",
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Clover_1.Clover_1",
+   "bounds": {
+    "origin": [
+     -10.4,
+     -1.8,
+     56.0
+    ],
+    "size": [
+     79.6,
+     76.4,
+     114.5
+    ]
+   },
+   "slots": [
+    "Leaves"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Clover_2.Clover_2",
+   "bounds": {
+    "origin": [
+     -7.7,
+     -5.4,
+     63.0
+    ],
+    "size": [
+     85.1,
+     83.7,
+     126.4
+    ]
+   },
+   "slots": [
+    "Leaves"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/CommonTree_1.CommonTree_1",
+   "bounds": {
+    "origin": [
+     -3.9,
+     6.4,
+     339.0
+    ],
+    "size": [
+     431.1,
+     457.8,
+     726.5
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_NormalTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/CommonTree_2.CommonTree_2",
+   "bounds": {
+    "origin": [
+     0.9,
+     28.6,
+     357.9
+    ],
+    "size": [
+     446.4,
+     427.6,
+     764.3
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_NormalTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/CommonTree_3.CommonTree_3",
+   "bounds": {
+    "origin": [
+     4.5,
+     6.0,
+     447.0
+    ],
+    "size": [
+     406.3,
+     424.1,
+     942.5
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_NormalTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/CommonTree_4.CommonTree_4",
+   "bounds": {
+    "origin": [
+     11.6,
+     -20.2,
+     447.6
+    ],
+    "size": [
+     382.6,
+     375.5,
+     943.8
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_NormalTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/CommonTree_5.CommonTree_5",
+   "bounds": {
+    "origin": [
+     -7.7,
+     -5.3,
+     326.0
+    ],
+    "size": [
+     367.1,
+     422.0,
+     700.6
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_NormalTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/DeadTree_1.DeadTree_1",
+   "bounds": {
+    "origin": [
+     48.2,
+     -2.9,
+     441.2
+    ],
+    "size": [
+     614.9,
+     574.9,
+     949.5
+    ]
+   },
+   "slots": [
+    "Bark_DeadTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/DeadTree_2.DeadTree_2",
+   "bounds": {
+    "origin": [
+     103.2,
+     66.6,
+     540.9
+    ],
+    "size": [
+     673.0,
+     637.9,
+     1148.8
+    ]
+   },
+   "slots": [
+    "Bark_DeadTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/DeadTree_3.DeadTree_3",
+   "bounds": {
+    "origin": [
+     -65.4,
+     -17.2,
+     630.5
+    ],
+    "size": [
+     638.8,
+     643.0,
+     1328.0
+    ]
+   },
+   "slots": [
+    "Bark_DeadTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/DeadTree_4.DeadTree_4",
+   "bounds": {
+    "origin": [
+     61.8,
+     26.7,
+     605.0
+    ],
+    "size": [
+     796.1,
+     773.2,
+     1277.1
+    ]
+   },
+   "slots": [
+    "Bark_DeadTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/DeadTree_5.DeadTree_5",
+   "bounds": {
+    "origin": [
+     20.8,
+     -59.1,
+     788.3
+    ],
+    "size": [
+     835.6,
+     841.3,
+     1643.7
+    ]
+   },
+   "slots": [
+    "Bark_DeadTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Fern_1.Fern_1",
+   "bounds": {
+    "origin": [
+     10.3,
+     15.2,
+     109.7
+    ],
+    "size": [
+     904.6,
+     848.7,
+     268.9
+    ]
+   },
+   "slots": [
+    "Leaves"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Flower_3_Group.Flower_3_Group",
+   "bounds": {
+    "origin": [
+     13.1,
+     -0.6,
+     99.3
+    ],
+    "size": [
+     148.8,
+     159.1,
+     205.5
+    ]
+   },
+   "slots": [
+    "Leaves",
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Flower_3_Single.Flower_3_Single",
+   "bounds": {
+    "origin": [
+     -2.7,
+     -8.2,
+     101.6
+    ],
+    "size": [
+     90.7,
+     87.8,
+     206.8
+    ]
+   },
+   "slots": [
+    "Leaves",
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Flower_4_Group.Flower_4_Group",
+   "bounds": {
+    "origin": [
+     -4.1,
+     4.8,
+     118.6
+    ],
+    "size": [
+     178.1,
+     136.8,
+     248.7
+    ]
+   },
+   "slots": [
+    "Leaves",
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Flower_4_Single.Flower_4_Single",
+   "bounds": {
+    "origin": [
+     3.1,
+     -1.5,
+     117.9
+    ],
+    "size": [
+     107.2,
+     77.3,
+     241.9
+    ]
+   },
+   "slots": [
+    "Leaves",
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Grass_Common_Short.Grass_Common_Short",
+   "bounds": {
+    "origin": [
+     -3.6,
+     -11.1,
+     64.5
+    ],
+    "size": [
+     63.9,
+     73.7,
+     133.4
+    ]
+   },
+   "slots": [
+    "Grass"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Grass_Common_Tall.Grass_Common_Tall",
+   "bounds": {
+    "origin": [
+     4.4,
+     1.8,
+     90.5
+    ],
+    "size": [
+     89.5,
+     99.3,
+     187.3
+    ]
+   },
+   "slots": [
+    "Grass"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Grass_Wispy_Short.Grass_Wispy_Short",
+   "bounds": {
+    "origin": [
+     -6.7,
+     2.2,
+     45.0
+    ],
+    "size": [
+     132.2,
+     121.0,
+     107.2
+    ]
+   },
+   "slots": [
+    "Grass"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Grass_Wispy_Tall.Grass_Wispy_Tall",
+   "bounds": {
+    "origin": [
+     3.1,
+     -2.2,
+     80.0
+    ],
+    "size": [
+     154.0,
+     159.4,
+     167.2
+    ]
+   },
+   "slots": [
+    "Grass"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Mushroom_Common.Mushroom_Common",
+   "bounds": {
+    "origin": [
+     -5.2,
+     -5.6,
+     21.4
+    ],
+    "size": [
+     56.4,
+     77.9,
+     46.3
+    ]
+   },
+   "slots": [
+    "Mushrooms"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Mushroom_Laetiporus.Mushroom_Laetiporus",
+   "bounds": {
+    "origin": [
+     3.3,
+     22.3,
+     22.3
+    ],
+    "size": [
+     136.6,
+     110.3,
+     76.7
+    ]
+   },
+   "slots": [
+    "Mushrooms"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Round_1.Pebble_Round_1",
+   "bounds": {
+    "origin": [
+     3.0,
+     2.4,
+     4.0
+    ],
+    "size": [
+     50.0,
+     36.7,
+     9.5
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Round_2.Pebble_Round_2",
+   "bounds": {
+    "origin": [
+     1.0,
+     -1.7,
+     4.4
+    ],
+    "size": [
+     44.9,
+     41.1,
+     9.4
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Round_3.Pebble_Round_3",
+   "bounds": {
+    "origin": [
+     -0.2,
+     2.1,
+     4.8
+    ],
+    "size": [
+     45.0,
+     48.5,
+     9.9
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Round_4.Pebble_Round_4",
+   "bounds": {
+    "origin": [
+     -0.7,
+     -0.5,
+     4.4
+    ],
+    "size": [
+     40.6,
+     45.2,
+     9.9
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Round_5.Pebble_Round_5",
+   "bounds": {
+    "origin": [
+     -0.7,
+     -2.8,
+     4.6
+    ],
+    "size": [
+     41.9,
+     34.6,
+     10.1
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Square_1.Pebble_Square_1",
+   "bounds": {
+    "origin": [
+     -1.6,
+     1.8,
+     6.3
+    ],
+    "size": [
+     43.5,
+     44.0,
+     13.0
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Square_2.Pebble_Square_2",
+   "bounds": {
+    "origin": [
+     -0.5,
+     2.1,
+     6.5
+    ],
+    "size": [
+     39.1,
+     28.0,
+     14.0
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Square_3.Pebble_Square_3",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.7,
+     7.1
+    ],
+    "size": [
+     37.3,
+     31.9,
+     15.9
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Square_4.Pebble_Square_4",
+   "bounds": {
+    "origin": [
+     -0.1,
+     -1.2,
+     8.1
+    ],
+    "size": [
+     34.0,
+     29.1,
+     16.8
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Square_5.Pebble_Square_5",
+   "bounds": {
+    "origin": [
+     0.7,
+     -0.2,
+     6.8
+    ],
+    "size": [
+     35.2,
+     45.0,
+     15.2
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pebble_Square_6.Pebble_Square_6",
+   "bounds": {
+    "origin": [
+     1.6,
+     1.1,
+     5.9
+    ],
+    "size": [
+     46.2,
+     26.3,
+     13.8
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Petal_1.Petal_1",
+   "bounds": {
+    "origin": [
+     -2.7,
+     -0.2,
+     12.2
+    ],
+    "size": [
+     46.0,
+     45.5,
+     24.4
+    ]
+   },
+   "slots": [
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Petal_2.Petal_2",
+   "bounds": {
+    "origin": [
+     1.6,
+     -1.4,
+     11.8
+    ],
+    "size": [
+     67.3,
+     63.1,
+     23.6
+    ]
+   },
+   "slots": [
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Petal_3.Petal_3",
+   "bounds": {
+    "origin": [
+     -0.5,
+     3.0,
+     9.5
+    ],
+    "size": [
+     61.9,
+     60.6,
+     18.9
+    ]
+   },
+   "slots": [
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Petal_4.Petal_4",
+   "bounds": {
+    "origin": [
+     2.1,
+     -0.0,
+     12.6
+    ],
+    "size": [
+     32.9,
+     24.4,
+     25.2
+    ]
+   },
+   "slots": [
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Petal_5.Petal_5",
+   "bounds": {
+    "origin": [
+     1.6,
+     -2.2,
+     14.5
+    ],
+    "size": [
+     83.4,
+     79.5,
+     28.9
+    ]
+   },
+   "slots": [
+    "Flowers"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pine_1.Pine_1",
+   "bounds": {
+    "origin": [
+     2.4,
+     -20.8,
+     342.3
+    ],
+    "size": [
+     494.5,
+     453.8,
+     731.7
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_Pine"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pine_2.Pine_2",
+   "bounds": {
+    "origin": [
+     -2.8,
+     -8.3,
+     345.3
+    ],
+    "size": [
+     572.8,
+     522.1,
+     737.6
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_Pine"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pine_3.Pine_3",
+   "bounds": {
+    "origin": [
+     -30.8,
+     -29.4,
+     346.1
+    ],
+    "size": [
+     361.1,
+     399.6,
+     739.2
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_Pine"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pine_4.Pine_4",
+   "bounds": {
+    "origin": [
+     2.9,
+     -26.0,
+     488.3
+    ],
+    "size": [
+     580.2,
+     537.1,
+     1023.6
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_Pine"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Pine_5.Pine_5",
+   "bounds": {
+    "origin": [
+     22.2,
+     -66.7,
+     412.7
+    ],
+    "size": [
+     642.0,
+     622.2,
+     872.4
+    ]
+   },
+   "slots": [
+    "Bark_NormalTree",
+    "Leaves_Pine"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Plant_1.Plant_1",
+   "bounds": {
+    "origin": [
+     -7.4,
+     -7.1,
+     47.2
+    ],
+    "size": [
+     127.3,
+     138.6,
+     101.4
+    ]
+   },
+   "slots": [
+    "Leaves"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Plant_1_Big.Plant_1_Big",
+   "bounds": {
+    "origin": [
+     5.1,
+     -9.5,
+     182.2
+    ],
+    "size": [
+     289.0,
+     312.6,
+     375.6
+    ]
+   },
+   "slots": [
+    "Leaves"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Plant_7.Plant_7",
+   "bounds": {
+    "origin": [
+     7.6,
+     1.7,
+     20.4
+    ],
+    "size": [
+     104.8,
+     96.2,
+     25.0
+    ]
+   },
+   "slots": [
+    "Leaves"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Plant_7_Big.Plant_7_Big",
+   "bounds": {
+    "origin": [
+     -4.6,
+     -16.9,
+     17.7
+    ],
+    "size": [
+     131.1,
+     136.2,
+     25.3
+    ]
+   },
+   "slots": [
+    "Leaves"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Rock_Medium_1.Rock_Medium_1",
+   "bounds": {
+    "origin": [
+     -11.5,
+     34.5,
+     85.9
+    ],
+    "size": [
+     322.5,
+     298.9,
+     226.0
+    ]
+   },
+   "slots": [
+    "Rocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Rock_Medium_2.Rock_Medium_2",
+   "bounds": {
+    "origin": [
+     -18.9,
+     8.0,
+     89.9
+    ],
+    "size": [
+     304.9,
+     247.9,
+     189.9
+    ]
+   },
+   "slots": [
+    "Rocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/Rock_Medium_3.Rock_Medium_3",
+   "bounds": {
+    "origin": [
+     -11.4,
+     84.8,
+     84.2
+    ],
+    "size": [
+     342.0,
+     347.6,
+     231.6
+    ]
+   },
+   "slots": [
+    "Rocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Round_Small_1.RockPath_Round_Small_1",
+   "bounds": {
+    "origin": [
+     -1.0,
+     3.5,
+     4.8
+    ],
+    "size": [
+     105.7,
+     147.6,
+     11.3
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Round_Small_2.RockPath_Round_Small_2",
+   "bounds": {
+    "origin": [
+     0.9,
+     -8.2,
+     4.5
+    ],
+    "size": [
+     114.0,
+     135.4,
+     10.5
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Round_Small_3.RockPath_Round_Small_3",
+   "bounds": {
+    "origin": [
+     0.2,
+     -4.5,
+     4.7
+    ],
+    "size": [
+     117.9,
+     129.0,
+     10.9
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Round_Thin.RockPath_Round_Thin",
+   "bounds": {
+    "origin": [
+     3.2,
+     -4.1,
+     4.6
+    ],
+    "size": [
+     145.7,
+     208.9,
+     11.0
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Round_Wide.RockPath_Round_Wide",
+   "bounds": {
+    "origin": [
+     0.7,
+     -6.1,
+     4.8
+    ],
+    "size": [
+     211.1,
+     212.9,
+     11.3
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Square_Small_1.RockPath_Square_Small_1",
+   "bounds": {
+    "origin": [
+     -0.9,
+     1.3,
+     6.6
+    ],
+    "size": [
+     101.9,
+     97.4,
+     15.0
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Square_Small_2.RockPath_Square_Small_2",
+   "bounds": {
+    "origin": [
+     -0.1,
+     -1.1,
+     6.1
+    ],
+    "size": [
+     99.3,
+     96.6,
+     14.9
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Square_Small_3.RockPath_Square_Small_3",
+   "bounds": {
+    "origin": [
+     2.2,
+     -1.1,
+     7.9
+    ],
+    "size": [
+     83.6,
+     107.6,
+     17.4
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Square_Thin.RockPath_Square_Thin",
+   "bounds": {
+    "origin": [
+     1.2,
+     -0.9,
+     7.8
+    ],
+    "size": [
+     156.0,
+     198.7,
+     17.6
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/RockPath_Square_Wide.RockPath_Square_Wide",
+   "bounds": {
+    "origin": [
+     0.2,
+     -0.6,
+     7.8
+    ],
+    "size": [
+     205.2,
+     198.7,
+     17.6
+    ]
+   },
+   "slots": [
+    "PathRocks"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/TwistedTree_1.TwistedTree_1",
+   "bounds": {
+    "origin": [
+     458.4,
+     -95.2,
+     816.1
+    ],
+    "size": [
+     1351.6,
+     1154.9,
+     1672.5
+    ]
+   },
+   "slots": [
+    "Bark_TwistedTree",
+    "Leaves_TwistedTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/TwistedTree_2.TwistedTree_2",
+   "bounds": {
+    "origin": [
+     -133.9,
+     -93.9,
+     927.3
+    ],
+    "size": [
+     1056.3,
+     920.3,
+     1894.9
+    ]
+   },
+   "slots": [
+    "Bark_TwistedTree",
+    "Leaves_TwistedTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/TwistedTree_3.TwistedTree_3",
+   "bounds": {
+    "origin": [
+     118.9,
+     -76.7,
+     783.5
+    ],
+    "size": [
+     1135.7,
+     1150.6,
+     1607.3
+    ]
+   },
+   "slots": [
+    "Bark_TwistedTree",
+    "Leaves_TwistedTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/TwistedTree_4.TwistedTree_4",
+   "bounds": {
+    "origin": [
+     86.3,
+     -149.6,
+     916.8
+    ],
+    "size": [
+     1038.1,
+     1129.3,
+     1873.8
+    ]
+   },
+   "slots": [
+    "Bark_TwistedTree",
+    "Leaves_TwistedTree"
+   ]
+  },
+  {
+   "path": "/Game/Art/LowPoly/Quaternius/Nature/TwistedTree_5.TwistedTree_5",
+   "bounds": {
+    "origin": [
+     100.1,
+     -164.5,
+     763.0
+    ],
+    "size": [
+     949.5,
+     938.7,
+     1566.2
+    ]
+   },
+   "slots": [
+    "Bark_TwistedTree",
+    "Leaves_TwistedTree"
+   ]
+  }
+ ],
+ "unmapped_slots": [
+  "/Game/Art/LowPoly/KayKit/Forest/Grass_1_Mesh.Grass_1_Mesh : WorldGridMaterial",
+  "/Game/Art/LowPoly/KayKit/Forest/Grass_1_SingleSided_Mesh.Grass_1_SingleSided_Mesh : WorldGridMaterial",
+  "/Game/Art/LowPoly/KayKit/Forest/Grass_2_Mesh.Grass_2_Mesh : WorldGridMaterial",
+  "/Game/Art/LowPoly/KayKit/Forest/Grass_2_SingleSided_Mesh.Grass_2_SingleSided_Mesh : WorldGridMaterial",
+  "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard.UAL1_Standard : M_Main",
+  "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard.UAL1_Standard : M_Joints"
+ ],
+ "errors": []
+}

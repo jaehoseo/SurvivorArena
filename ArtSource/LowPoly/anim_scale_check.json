@@ -1,0 +1,1428 @@
+{
+ "generated": "2026-12-07 19:44:16",
+ "sets": {
+  "KayKit": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Knight",
+   "anim": "/Game/Art/LowPoly/KayKit/Animations/Rig_Medium_General_Idle_A",
+   "ok": true,
+   "results": [
+    {
+     "candidate": "지금 애니",
+     "ref_height": 124.14,
+     "anim_height": 122.78,
+     "ratio": 0.989,
+     "anim_chain": [
+      {
+       "bone": "Rig_Medium",
+       "location": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "scale": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      },
+      {
+       "bone": "root",
+       "location": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "hips",
+       "location": [
+        0.0,
+        -0.392,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "spine",
+       "location": [
+        -0.0,
+        -0.192,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "chest",
+       "location": [
+        0.0,
+        -0.375,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "head",
+       "location": [
+        0.0,
+        -0.269,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "chain": [
+    "Rig_Medium",
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "head"
+   ],
+   "reference": [
+    {
+     "bone": "Rig_Medium",
+     "location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      100.0,
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "bone": "root",
+     "location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "hips",
+     "location": [
+      0.0,
+      -0.406,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "spine",
+     "location": [
+      0.0,
+      -0.192,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "chest",
+     "location": [
+      0.0,
+      -0.375,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "head",
+     "location": [
+      0.0,
+      -0.269,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "UAL": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard",
+   "anim": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Anim_Armature_Idle_Loop",
+   "ok": true,
+   "results": [
+    {
+     "candidate": "지금 애니",
+     "ref_height": 156.88,
+     "anim_height": 1.53,
+     "ratio": 0.0097,
+     "anim_chain": [
+      {
+       "bone": "root",
+       "location": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "pelvis",
+       "location": [
+        0.005,
+        -0.086,
+        0.877
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "spine_01",
+       "location": [
+        0.0,
+        -0.138,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "spine_02",
+       "location": [
+        0.0,
+        -0.124,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "spine_03",
+       "location": [
+        -0.0,
+        -0.141,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "neck_01",
+       "location": [
+        0.0,
+        -0.173,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Head",
+       "location": [
+        0.0,
+        -0.083,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "convert_scene_unit": false,
+     "import_uniform_scale": 100.0,
+     "strip_root": "root",
+     "candidate": "뿌리 뼈 root 트랙 지우기 (애니 43개)",
+     "ref_height": 156.88,
+     "anim_height": 152.56,
+     "ratio": 0.9725,
+     "anim_chain": [
+      {
+       "bone": "root",
+       "location": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "scale": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      },
+      {
+       "bone": "pelvis",
+       "location": [
+        0.005,
+        -0.086,
+        0.877
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "spine_01",
+       "location": [
+        0.0,
+        -0.138,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "spine_02",
+       "location": [
+        0.0,
+        -0.124,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "spine_03",
+       "location": [
+        -0.0,
+        -0.141,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "neck_01",
+       "location": [
+        0.0,
+        -0.173,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Head",
+       "location": [
+        0.0,
+        -0.083,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "chain": [
+    "root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "Head"
+   ],
+   "reference": [
+    {
+     "bone": "root",
+     "location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      100.0,
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "bone": "pelvis",
+     "location": [
+      -0.0,
+      -0.05,
+      0.917
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "spine_01",
+     "location": [
+      0.0,
+      -0.138,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "spine_02",
+     "location": [
+      0.0,
+      -0.124,
+      -0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "spine_03",
+     "location": [
+      -0.0,
+      -0.141,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "neck_01",
+     "location": [
+      -0.0,
+      -0.173,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Head",
+     "location": [
+      0.0,
+      -0.083,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "chosen": {
+    "convert_scene_unit": false,
+    "import_uniform_scale": 100.0,
+    "strip_root": "root"
+   }
+  },
+  "Slime": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Monsters/Slime",
+   "anim": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Anim_Armature_Slime_Idle",
+   "ok": true,
+   "results": [
+    {
+     "candidate": "지금 애니",
+     "ref_height": 174.58,
+     "anim_height": 1.75,
+     "ratio": 0.01,
+     "anim_chain": [
+      {
+       "bone": "Root",
+       "location": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Body",
+       "location": [
+        0.0,
+        -0.408,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Neck",
+       "location": [
+        0.0,
+        -0.438,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Head",
+       "location": [
+        -0.148,
+        -0.389,
+        0.052
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "RightEye",
+       "location": [
+        0.728,
+        -0.296,
+        -0.277
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "RightEye_end",
+       "location": [
+        -0.0,
+        -0.271,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "convert_scene_unit": true,
+     "import_uniform_scale": 1.0,
+     "strip_root": "Root",
+     "candidate": "뿌리 뼈 Root 트랙 지우기 (애니 4개)",
+     "ref_height": 174.58,
+     "anim_height": 174.58,
+     "ratio": 1.0,
+     "anim_chain": [
+      {
+       "bone": "Root",
+       "location": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "scale": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      },
+      {
+       "bone": "Body",
+       "location": [
+        0.0,
+        -0.408,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Neck",
+       "location": [
+        0.0,
+        -0.438,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Head",
+       "location": [
+        -0.148,
+        -0.389,
+        0.052
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "RightEye",
+       "location": [
+        0.728,
+        -0.296,
+        -0.277
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "RightEye_end",
+       "location": [
+        -0.0,
+        -0.271,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "chain": [
+    "Root",
+    "Body",
+    "Neck",
+    "Head",
+    "RightEye",
+    "RightEye_end"
+   ],
+   "reference": [
+    {
+     "bone": "Root",
+     "location": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      100.0,
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "bone": "Body",
+     "location": [
+      0.0,
+      -0.408,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Neck",
+     "location": [
+      0.0,
+      -0.438,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Head",
+     "location": [
+      -0.148,
+      -0.389,
+      0.052
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "RightEye",
+     "location": [
+      0.728,
+      -0.296,
+      -0.277
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "RightEye_end",
+     "location": [
+      -0.0,
+      -0.271,
+      -0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "chosen": {
+    "convert_scene_unit": true,
+    "import_uniform_scale": 1.0,
+    "strip_root": "Root"
+   }
+  },
+  "Skeleton": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton",
+   "anim": "/Game/Art/LowPoly/Quaternius/Monsters/Skeleton_Anim_SkeletonArmature_Skeleton_Idle",
+   "ok": true,
+   "results": [
+    {
+     "candidate": "지금 애니",
+     "ref_height": 524.77,
+     "anim_height": 533.81,
+     "ratio": 1.0172,
+     "anim_chain": [
+      {
+       "bone": "SkeletonArmature",
+       "location": [
+        1.354,
+        0.186,
+        135.451
+       ],
+       "scale": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      },
+      {
+       "bone": "Hips",
+       "location": [
+        0.0,
+        0.0,
+        0.456
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Torso",
+       "location": [
+        0.0,
+        -0.626,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Neck",
+       "location": [
+        0.0,
+        -1.184,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Head",
+       "location": [
+        0.0,
+        -0.284,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Head_end",
+       "location": [
+        -0.0,
+        -1.436,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "chain": [
+    "SkeletonArmature",
+    "Hips",
+    "Torso",
+    "Neck",
+    "Head",
+    "Head_end"
+   ],
+   "reference": [
+    {
+     "bone": "SkeletonArmature",
+     "location": [
+      1.354,
+      0.186,
+      135.453
+     ],
+     "scale": [
+      100.0,
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "bone": "Hips",
+     "location": [
+      0.0,
+      0.0,
+      0.374
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Torso",
+     "location": [
+      -0.0,
+      -0.626,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Neck",
+     "location": [
+      -0.0,
+      -1.184,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Head",
+     "location": [
+      0.0,
+      -0.284,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Head_end",
+     "location": [
+      -0.0,
+      -1.428,
+      0.003
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "Bat": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Monsters/Bat.Bat_Bat",
+   "anim": "/Game/Art/LowPoly/Quaternius/Monsters/Bat_Bat_Anim_BatArmature_Bat_Flying",
+   "ok": true,
+   "results": [
+    {
+     "candidate": "지금 애니",
+     "ref_height": 304.7,
+     "anim_height": 304.71,
+     "ratio": 1.0,
+     "anim_chain": [
+      {
+       "bone": "BatArmature",
+       "location": [
+        0.0,
+        -0.0,
+        0.0
+       ],
+       "scale": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      },
+      {
+       "bone": "Root",
+       "location": [
+        -0.0,
+        0.004,
+        -0.035
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "BodyRoot",
+       "location": [
+        0.0,
+        -1.279,
+        0.007
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Body",
+       "location": [
+        -0.0,
+        -0.311,
+        0.001
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Neck",
+       "location": [
+        -0.0,
+        -0.976,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Head",
+       "location": [
+        -0.0,
+        -0.229,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Face",
+       "location": [
+        -0.0,
+        -0.351,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "chain": [
+    "BatArmature",
+    "Root",
+    "BodyRoot",
+    "Body",
+    "Neck",
+    "Head",
+    "Face"
+   ],
+   "reference": [
+    {
+     "bone": "BatArmature",
+     "location": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "scale": [
+      100.0,
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "bone": "Root",
+     "location": [
+      -0.0,
+      0.004,
+      -0.035
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "BodyRoot",
+     "location": [
+      0.0,
+      -1.279,
+      0.007
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Body",
+     "location": [
+      -0.0,
+      -0.311,
+      0.001
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Neck",
+     "location": [
+      0.0,
+      -0.976,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Head",
+     "location": [
+      -0.0,
+      -0.23,
+      -0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Face",
+     "location": [
+      -0.0,
+      -0.351,
+      -0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "Dragon": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon.Dragon_Dragon",
+   "anim": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Anim_DragonArmature_Dragon_Flying",
+   "ok": true,
+   "results": [
+    {
+     "candidate": "지금 애니",
+     "ref_height": 342.67,
+     "anim_height": 342.67,
+     "ratio": 1.0,
+     "anim_chain": [
+      {
+       "bone": "DragonArmature",
+       "location": [
+        0.0,
+        -0.0,
+        0.0
+       ],
+       "scale": [
+        100.0,
+        100.0,
+        100.0
+       ]
+      },
+      {
+       "bone": "Root",
+       "location": [
+        -0.0,
+        0.004,
+        -0.035
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "BodyRoot",
+       "location": [
+        0.0,
+        -1.279,
+        0.007
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Body",
+       "location": [
+        -0.0,
+        -0.311,
+        -0.116
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Shoulder_L",
+       "location": [
+        0.253,
+        -0.439,
+        -0.088
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Wing1_L",
+       "location": [
+        0.0,
+        -0.468,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Wing2_L",
+       "location": [
+        -0.0,
+        -0.493,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Wing3_L",
+       "location": [
+        -0.0,
+        -0.621,
+        -0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "bone": "Wing4_L",
+       "location": [
+        -0.0,
+        -0.675,
+        0.0
+       ],
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "chain": [
+    "DragonArmature",
+    "Root",
+    "BodyRoot",
+    "Body",
+    "Shoulder_L",
+    "Wing1_L",
+    "Wing2_L",
+    "Wing3_L",
+    "Wing4_L"
+   ],
+   "reference": [
+    {
+     "bone": "DragonArmature",
+     "location": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "scale": [
+      100.0,
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "bone": "Root",
+     "location": [
+      -0.0,
+      0.004,
+      -0.035
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "BodyRoot",
+     "location": [
+      0.0,
+      -1.279,
+      0.007
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Body",
+     "location": [
+      -0.0,
+      -0.311,
+      -0.116
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Shoulder_L",
+     "location": [
+      0.253,
+      -0.439,
+      -0.088
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Wing1_L",
+     "location": [
+      0.0,
+      -0.468,
+      -0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Wing2_L",
+     "location": [
+      0.0,
+      -0.493,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Wing3_L",
+     "location": [
+      -0.0,
+      -0.621,
+      -0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "bone": "Wing4_L",
+     "location": [
+      -0.0,
+      -0.675,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  }
+ },
+ "errors": []
+}

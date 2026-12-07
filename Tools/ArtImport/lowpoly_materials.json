@@ -1,0 +1,244 @@
+{
+ "KayKit": {
+  "barbarian": {
+   "base": "KayKit_Adventurers/Textures/barbarian_texture.png"
+  },
+  "knight": {
+   "base": "KayKit_Adventurers/Textures/knight_texture.png"
+  },
+  "mage": {
+   "base": "KayKit_Adventurers/Textures/mage_texture.png"
+  },
+  "ranger": {
+   "base": "KayKit_Adventurers/Textures/ranger_texture.png"
+  },
+  "rogue": {
+   "base": "KayKit_Adventurers/Textures/rogue_texture.png"
+  },
+  "skeleton": {
+   "base": "KayKit_Skeletons/texture/skeleton_texture.png"
+  },
+  "Glow": {
+   "tint": [
+    1,
+    1,
+    0.19
+   ],
+   "emissive_color": [
+    4,
+    4,
+    0.75
+   ]
+  },
+  "forest": {
+   "base": "KayKit_Forest/Textures/forest_texture.png"
+  },
+  "knight_B": {
+   "base": "_Generated/Textures/knight_texture_B.png"
+  },
+  "rogue_B": {
+   "base": "_Generated/Textures/rogue_texture_B.png"
+  },
+  "ranger_B": {
+   "base": "_Generated/Textures/ranger_texture_B.png"
+  },
+  "mage_B": {
+   "base": "_Generated/Textures/mage_texture_B.png"
+  },
+  "texture": {
+   "base": "KayKit_Dungeon/Assets/texture/dungeon_texture.png",
+   "instance": "MI_dungeon"
+  }
+ },
+ "Quaternius": {
+  "MI_Elf_Male": {
+   "base": "Quaternius_FantasyRaces/Textures/T_Elf_Male_BaseColor_1.png",
+   "normal": "Quaternius_FantasyRaces/Textures/Unreal Normal Maps/T_Elf_Male_Normal.png"
+  },
+  "MI_Elf_Female": {
+   "base": "Quaternius_FantasyRaces/Textures/T_Elf_Female_BaseColor_1.png",
+   "normal": "Quaternius_FantasyRaces/Textures/Unreal Normal Maps/T_Elf_Female_Normal.png"
+  },
+  "MI_Orc_Male": {
+   "base": "Quaternius_FantasyRaces/Textures/T_Orc_Male_BaseColor_1.png",
+   "normal": "Quaternius_FantasyRaces/Textures/Unreal Normal Maps/T_Orc_Male_Normal.png"
+  },
+  "MI_Orc_Female": {
+   "base": "Quaternius_FantasyRaces/Textures/T_Orc_Female_BaseColor_1.png",
+   "normal": "Quaternius_FantasyRaces/Textures/Unreal Normal Maps/T_Orc_Female_Normal.png"
+  },
+  "MI_FantasyHair": {
+   "base": "Quaternius_FantasyRaces/Textures/T_FantasyHair_BaseColor_1.png",
+   "normal": "Quaternius_FantasyRaces/Textures/Unreal Normal Maps/T_FantasyHair_Normal.png"
+  },
+  "MI_Eyes_Green": {
+   "base": "Quaternius_FantasyRaces/Textures/T_Eye_Green.png",
+   "normal": "Quaternius_FantasyRaces/Textures/Unreal Normal Maps/T_Eye_Normal.png"
+  },
+  "MI_Eyes_Orc": {
+   "base": "Quaternius_FantasyRaces/Textures/T_Eye_Orc.png"
+  },
+  "MI_Eyes_Brown": {
+   "base": "Quaternius_FantasyRaces/Textures/T_Eye_Orc.png"
+  },
+  "MI_Imp": {
+   "base": "Quaternius_Bestiary/Textures/T_Imp_BaseColor_1.png",
+   "normal": "Quaternius_Bestiary/Textures/Unreal Normals/T_Imp_Normal_Unreal.png",
+   "emissive": "Quaternius_Bestiary/Textures/T_Imp_Emissive.png",
+   "emissive_color": [
+    1,
+    1,
+    1
+   ]
+  },
+  "MI_Puglin": {
+   "base": "Quaternius_Bestiary/Textures/T_Puglin_BaseColor_1.png",
+   "normal": "Quaternius_Bestiary/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png",
+   "emissive": "Quaternius_Bestiary/Textures/T_Puglin_Emissive.png",
+   "emissive_color": [
+    1,
+    1,
+    1
+   ]
+  },
+  "Leaves_TwistedTree": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Leaves_TwistedTree_C.png",
+   "masked": true
+  },
+  "Leaves_NormalTree": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Leaves_NormalTree_C.png",
+   "masked": true
+  },
+  "Flowers": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Flowers.png",
+   "masked": true
+  },
+  "Leaves": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Leaves.png",
+   "masked": true
+  },
+  "Bark_NormalTree": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Bark_NormalTree.png",
+   "normal": "Quaternius_StylizedNatureMegaKit/Textures/Bark_NormalTree_Normal.png",
+   "flip_normal": true,
+   "masked": true
+  },
+  "Bark_DeadTree": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Bark_DeadTree.png",
+   "normal": "Quaternius_StylizedNatureMegaKit/Textures/Bark_DeadTree_Normal.png",
+   "flip_normal": true
+  },
+  "Grass": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Grass.png"
+  },
+  "Mushrooms": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Mushrooms.png"
+  },
+  "PathRocks": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/PathRocks_Diffuse.png"
+  },
+  "Leaves_Pine": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Leaf_Pine_C.png",
+   "masked": true
+  },
+  "Rocks": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Rocks_Diffuse.png"
+  },
+  "Bark_TwistedTree": {
+   "base": "Quaternius_StylizedNatureMegaKit/Textures/Bark_TwistedTree.png",
+   "normal": "Quaternius_StylizedNatureMegaKit/Textures/Bark_TwistedTree_Normal.png",
+   "flip_normal": true
+  },
+  "Bat:Main": {
+   "tint": [
+    0.0212,
+    0.011,
+    0.0497
+   ]
+  },
+  "Bat:Black": {
+   "tint": [
+    0.0036,
+    0.0036,
+    0.0036
+   ]
+  },
+  "Bat:Belly": {
+   "tint": [
+    0.8,
+    0.5304,
+    0.0911
+   ]
+  },
+  "Bat:Nose": {
+   "tint": [
+    0.1529,
+    0.0452,
+    0.1022
+   ]
+  },
+  "Bat:Eyes": {
+   "tint": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Dragon:Main": {
+   "tint": [
+    0.0497,
+    0.0116,
+    0.0144
+   ]
+  },
+  "Dragon:Wings": {
+   "tint": [
+    0.0134,
+    0.0134,
+    0.0134
+   ]
+  },
+  "Dragon:Belly": {
+   "tint": [
+    0.3264,
+    0.2261,
+    0.0235
+   ]
+  },
+  "Dragon:Claws": {
+   "tint": [
+    0.009,
+    0.009,
+    0.009
+   ]
+  },
+  "Dragon:Eyes": {
+   "tint": [
+    0.0134,
+    0.0134,
+    0.0134
+   ]
+  },
+  "Skeleton:Skeleton": {
+   "tint": [
+    0.6038,
+    0.4792,
+    0.3204
+   ]
+  },
+  "Slime:Body": {
+   "tint": [
+    0.2664,
+    0.7991,
+    0.1413
+   ]
+  },
+  "Slime:Eyes": {
+   "tint": [
+    0.016,
+    0.016,
+    0.016
+   ]
+  }
+ }
+}

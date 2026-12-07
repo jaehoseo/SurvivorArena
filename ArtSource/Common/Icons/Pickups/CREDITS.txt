@@ -1,0 +1,7 @@
+Pickup pictures: T_Pickup_Gem_* are original (made by Tools/Common/make_pickup_icons.py).
+The others use pictures from game-icons.net (https://game-icons.net), licensed CC BY 3.0
+(https://creativecommons.org/licenses/by/3.0/). Modified: colored, outlined and given a glow.
+
+Picture	game-icons.net picture	Icons made by
+T_Pickup_Magnet	magnet	Lorc
+T_Pickup_Food	meat	Lorc

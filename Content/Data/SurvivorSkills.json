@@ -1,0 +1,4483 @@
+{
+	"_Comment": [
+		"무기/패시브 데이터 (계열 10 x 공격 5 + 버프 3 + 패시브 3).",
+		"단위: CooldownMs 는 ms (설정 CooldownScale 을 곱한다), DamagePermil 은 공격력 대비 ‰, AreaRange 는 cm (설정 AreaRangeScale 을 곱한다).",
+		"StatMods.Category 는 서바이버 스탯 이름 (끝에 % 가 있으면 퍼센트 보정)."
+	],
+	"Weapons": [
+		{
+			"Id": "A_OneHandSword_1",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 101,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "돌진 베기",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_OneHandSword_1.T_Icon_A_OneHandSword_1",
+			"CooldownMs": 7000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 1980,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ult_Impact_01.P_FengMao_Ult_Impact_01",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/HardKnocks/FX/P_SwingMesh.P_SwingMesh",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_ShockwaveImpact.P_Grux_Melee_ShockwaveImpact",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_OneHandSword_2",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 102,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "검풍",
+			"Description": "가장 가까운 적에게 검기를 날려 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_OneHandSword_2.T_Icon_A_OneHandSword_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 2400,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ult_Impact_01.P_FengMao_Ult_Impact_01",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_SkillShotDash_Projectile_Trail.P_SkillShotDash_Projectile_Trail",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/HardKnocks/FX/P_SwingMesh.P_SwingMesh",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_OneHandSword_3",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 103,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "원형 베기",
+			"Description": "자신 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_OneHandSword_3.T_Icon_A_OneHandSword_3",
+			"CooldownMs": 12000,
+			"Range": 250,
+			"Shape": "AreaAtSelf",
+			"AreaRange": 600,
+			"MaxTargets": 8,
+			"DamagePermil": 2890,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Primary/FX/P_FengMao_Melee_SucessfulImpact.P_FengMao_Melee_SucessfulImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_FengMao_Bamf.P_FengMao_Bamf",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Jumpdust.P_Rampage_Jumpdust",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_OneHandSword_4",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 104,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "방패 강습",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_OneHandSword_4.T_Icon_A_OneHandSword_4",
+			"CooldownMs": 16000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 5280,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ult_Impact_01.P_FengMao_Ult_Impact_01",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_FengMao_Bamf.P_FengMao_Bamf",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/SlowShield/FX/PS_SlowShield.PS_SlowShield",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_OneHandSword_5",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 105,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "수호자의 낙인",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 주고 기절시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_OneHandSword_5.T_Icon_A_OneHandSword_5",
+			"CooldownMs": 20000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 7040,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Primary/FX/P_FengMao_Melee_SucessfulImpact.P_FengMao_Melee_SucessfulImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Stun"
+			],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Block/FX/PS_FengMao_AttackBuff.PS_FengMao_AttackBuff",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_ShockwaveImpact.P_Grux_Melee_ShockwaveImpact",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_OneHandSword_1",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 111,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "검술 집중",
+			"Description": "검을 다루는 손이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_OneHandSword_1.T_Icon_B_OneHandSword_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_OneHandSword_2",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 112,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "약점 노리기",
+			"Description": "적의 빈틈을 노려 치명타가 잦아집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_OneHandSword_2.T_Icon_B_OneHandSword_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.05
+				},
+				{
+					"Category": "CritDamage",
+					"Value": 0.15
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_OneHandSword_3",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 113,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "전장의 함성",
+			"Description": "함성으로 기세를 올려 주는 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_OneHandSword_3.T_Icon_B_OneHandSword_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_TwoHandSword_1",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 201,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "지면 베기",
+			"Description": "자신 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandSword_1.T_Icon_A_TwoHandSword_1",
+			"CooldownMs": 8000,
+			"Range": 250,
+			"Shape": "AreaAtSelf",
+			"AreaRange": 500,
+			"MaxTargets": 8,
+			"DamagePermil": 1683,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_SucessfulImpact.P_Grux_Melee_SucessfulImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_MeteorBigImpact_Undertow.P_Gideon_MeteorBigImpact_Undertow",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_MeteorBigImpact_Undertow.P_Gideon_MeteorBigImpact_Undertow",
+						"Time": 0.25,
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Explosion_Small.S_Explosion_Small",
+						"AllTargets": true
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_TwoHandSword_2",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 202,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "삼연 검기",
+			"Description": "여러 갈래로 검기를 날려 맞은 곳 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandSword_2.T_Icon_A_TwoHandSword_2",
+			"CooldownMs": 10000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 550,
+			"MaxTargets": 8,
+			"DamagePermil": 1795,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_SucessfulImpact.P_Grux_Melee_SucessfulImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_SkillShotDash_Projectile_Trail.P_SkillShotDash_Projectile_Trail",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": true,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Ultimate/FX/P_UltMeshArc_Expanding.P_UltMeshArc_Expanding",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_TwoHandSword_3",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 203,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "도약 강타",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 주고 묶어 둡니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandSword_3.T_Icon_A_TwoHandSword_3",
+			"CooldownMs": 13000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4114,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_SkillshotAOE_Explosion.P_Morigesh_NorthernMystic_SkillshotAOE_Explosion",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Trap"
+			],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Relentless/FX/P_Sevarog_Relentless_Dustkick.P_Sevarog_Relentless_Dustkick",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_SmashArc.P_Rampage_SmashArc",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_TwoHandSword_4",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 204,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "회오리 참격",
+			"Description": "자신 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandSword_4.T_Icon_A_TwoHandSword_4",
+			"CooldownMs": 17000,
+			"Range": 250,
+			"Shape": "AreaAtSelf",
+			"AreaRange": 700,
+			"MaxTargets": 8,
+			"DamagePermil": 4488,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonRampage/FX/Particles/Abilities/Primary/FX/P_Rampage_Melee_Impact.P_Rampage_Melee_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Ultimate/FX/P_UltMeshArc_Expanding.P_UltMeshArc_Expanding",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Lunge_Impact.P_Rampage_Lunge_Impact",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_TwoHandSword_5",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 205,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "파천일격",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 주고 기절시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandSword_5.T_Icon_A_TwoHandSword_5",
+			"CooldownMs": 21000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 7744,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_SucessfulImpact.P_Grux_Melee_SucessfulImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Stun"
+			],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Ultimate/FX/P_UltMeshArc_Expanding.P_UltMeshArc_Expanding",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_ShockwaveImpact.P_Grux_Melee_ShockwaveImpact",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_TwoHandSword_1",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 211,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "광전사의 호흡",
+			"Description": "거칠게 숨을 몰아쉬며 공격이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_TwoHandSword_1.T_Icon_B_TwoHandSword_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_TwoHandSword_2",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 212,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "칼끝 집중",
+			"Description": "칼끝에 힘을 모아 치명타와 피해가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_TwoHandSword_2.T_Icon_B_TwoHandSword_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.08
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.05
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_TwoHandSword_3",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 213,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "불굴의 기세",
+			"Description": "물러서지 않는 기세로 피해가 커지고 받는 피해가 줄어듭니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_TwoHandSword_3.T_Icon_B_TwoHandSword_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.15
+				},
+				{
+					"Category": "DamageReduction",
+					"Value": 0.05
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_TwoHandMace_1",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 301,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "내려찍기",
+			"Description": "자신 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandMace_1.T_Icon_A_TwoHandMace_1",
+			"CooldownMs": 8000,
+			"Range": 250,
+			"Shape": "AreaAtSelf",
+			"AreaRange": 500,
+			"MaxTargets": 8,
+			"DamagePermil": 1683,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonRampage/FX/Particles/Abilities/Primary/FX/P_Rampage_Melee_Impact.P_Rampage_Melee_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Blunt.S_Hit_Blunt",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_SmashArc.P_Rampage_SmashArc",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Block/FX/PS_FengMao_AttackBuff.PS_FengMao_AttackBuff",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_TwoHandMace_2",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 302,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "분쇄",
+			"Description": "가장 가까운 적에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandMace_2.T_Icon_A_TwoHandMace_2",
+			"CooldownMs": 10000,
+			"Range": 250,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 2640,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonRampage/FX/Particles/Abilities/Primary/FX/P_Rampage_Melee_Impact.P_Rampage_Melee_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Blunt.S_Hit_Blunt",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_SmashArc.P_Rampage_SmashArc",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/RipplingSmash/FX/P_RipplingSmash_Aligned_Initial.P_RipplingSmash_Aligned_Initial",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_TwoHandMace_3",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 303,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "진동 강타",
+			"Description": "자신 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandMace_3.T_Icon_A_TwoHandMace_3",
+			"CooldownMs": 13000,
+			"Range": 250,
+			"Shape": "AreaAtSelf",
+			"AreaRange": 600,
+			"MaxTargets": 8,
+			"DamagePermil": 3179,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonRampage/FX/Particles/Abilities/Primary/FX/P_Rampage_Melee_Impact.P_Rampage_Melee_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Blunt.S_Hit_Blunt",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ult_Chargeup.P_FengMao_Ult_Chargeup",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Ultimate/FX/P_UltMeshArc_Expanding.P_UltMeshArc_Expanding",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_TwoHandMace_4",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 304,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "대지 울림",
+			"Description": "자신 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandMace_4.T_Icon_A_TwoHandMace_4",
+			"CooldownMs": 17000,
+			"Range": 250,
+			"Shape": "AreaAtSelf",
+			"AreaRange": 700,
+			"MaxTargets": 8,
+			"DamagePermil": 4488,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonSevarog/FX/Particles/Abilities/Primary/FX/P_Sevarog_Melee_SucessfulImpact.P_Sevarog_Melee_SucessfulImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Blunt.S_Hit_Blunt",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/RipplingSmash/FX/P_RipplingSmash_Aligned_Initial.P_RipplingSmash_Aligned_Initial",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Lunge_Impact.P_Rampage_Lunge_Impact",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_TwoHandMace_5",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 305,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "천지붕괴",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 주고 넘어뜨립니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_TwoHandMace_5.T_Icon_A_TwoHandMace_5",
+			"CooldownMs": 21000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 7744,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonSevarog/FX/Particles/Abilities/Primary/FX/P_Sevarog_Melee_SucessfulImpact.P_Sevarog_Melee_SucessfulImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Blunt.S_Hit_Blunt",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"FallDown"
+			],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Lunge_Impact.P_Rampage_Lunge_Impact",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/HardKnocks/FX/P_Hardknocks_AOE.P_Hardknocks_AOE",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_TwoHandMace_1",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 311,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "투쟁심",
+			"Description": "싸움에 몰입해 공격이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_TwoHandMace_1.T_Icon_B_TwoHandMace_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_TwoHandMace_2",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 312,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "돌격 태세",
+			"Description": "몸을 낮추고 돌격해 공격과 이동이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_TwoHandMace_2.T_Icon_B_TwoHandMace_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.12
+				},
+				{
+					"Category": "MoveSpeed%",
+					"Value": 0.08
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_TwoHandMace_3",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 313,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "전장 장악",
+			"Description": "무게를 실어 휘둘러 피해와 넉백이 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_TwoHandMace_3.T_Icon_B_TwoHandMace_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.15
+				},
+				{
+					"Category": "KnockbackPower",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_Dagger_1",
+			"WeaponType": "Dagger",
+			"SortOrder": 401,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "그림자 습격",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 주고 기절시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Dagger_1.T_Icon_A_Dagger_1",
+			"CooldownMs": 7000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 1782,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_DOT_Impact.P_Morigesh_NorthernMystic_DOT_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Stun"
+			],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Effects/P_Sparrow_DustKickUp.P_Sparrow_DustKickUp",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Relentless/FX/P_SevarogSpeedBlur.P_SevarogSpeedBlur",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Dagger_2",
+			"WeaponType": "Dagger",
+			"SortOrder": 402,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "투척 단검",
+			"Description": "가장 가까운 적에게 단검을 던져 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Dagger_2.T_Icon_A_Dagger_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 2160,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_HitPlayer_Rogue.P_DaggerThrow_HitPlayer_Rogue",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_Dagger_Projectile_Rogue.P_Dagger_Projectile_Rogue",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_Spawn_Rogue.P_DaggerThrow_Spawn_Rogue",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ultimate_JumpDust.P_FengMao_Ultimate_JumpDust",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Throw.S_Throw",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Dagger_3",
+			"WeaponType": "Dagger",
+			"SortOrder": 403,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "급소 관통",
+			"Description": "가장 가까운 적에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Dagger_3.T_Icon_A_Dagger_3",
+			"CooldownMs": 12000,
+			"Range": 250,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 3060,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_Melee_SucessfulImpact_Rogue.P_Melee_SucessfulImpact_Rogue",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/HardKnocks/FX/P_SwingMesh.P_SwingMesh",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ultimate_JumpDust.P_FengMao_Ultimate_JumpDust",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Dagger_4",
+			"WeaponType": "Dagger",
+			"SortOrder": 404,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "암살",
+			"Description": "가장 가까운 적에게 근접 피해를 주고 마비시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Dagger_4.T_Icon_A_Dagger_4",
+			"CooldownMs": 16000,
+			"Range": 250,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4320,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_Melee_SucessfulImpact_Rogue.P_Melee_SucessfulImpact_Rogue",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Paralysis"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonShinbi/FX/Particles/Abilities/Dash/FX/P_Mudang_Dash_Base.P_Mudang_Dash_Base",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/HardKnocks/FX/P_SwingMesh.P_SwingMesh",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Dagger_5",
+			"WeaponType": "Dagger",
+			"SortOrder": 405,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "섬광 난무",
+			"Description": "가장 가까운 적에게 뛰어들어 근접 피해를 주고 마비시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Dagger_5.T_Icon_A_Dagger_5",
+			"CooldownMs": 20000,
+			"Range": 1400,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 6336,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_HitPlayer_Rogue.P_DaggerThrow_HitPlayer_Rogue",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Paralysis"
+			],
+			"Leap": true,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ult_Chargeup.P_FengMao_Ult_Chargeup",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonShinbi/FX/Particles/Abilities/CirclingWolves/FX/P_Mudang_Lens_Flares.P_Mudang_Lens_Flares",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Heavy.S_Swing_Heavy",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_Dagger_1",
+			"WeaponType": "Dagger",
+			"SortOrder": 411,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "재빠른 손",
+			"Description": "단검을 쥔 손이 가벼워집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Dagger_1.T_Icon_B_Dagger_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Dagger_2",
+			"WeaponType": "Dagger",
+			"SortOrder": 412,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "치명의 눈",
+			"Description": "급소가 눈에 들어와 치명타 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Dagger_2.T_Icon_B_Dagger_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.04
+				},
+				{
+					"Category": "CritDamage",
+					"Value": 0.2
+				},
+				{
+					"Category": "Attack",
+					"Value": 1.0
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Dagger_3",
+			"WeaponType": "Dagger",
+			"SortOrder": 413,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "냉혹한 집중",
+			"Description": "모든 감각을 칼끝에 모아 공격이 빨라지고 치명타가 잦아집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Dagger_3.T_Icon_B_Dagger_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.1
+				},
+				{
+					"Category": "CritChance",
+					"Value": 0.08
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_Bow_1",
+			"WeaponType": "Bow",
+			"SortOrder": 501,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "강궁 사격",
+			"Description": "가장 가까운 적에게 화살을 쏴 원거리 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Bow_1.T_Icon_A_Bow_1",
+			"CooldownMs": 7000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 1800,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_UltHit.P_Sparrow_UltHit",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Pierce.S_Hit_Pierce",
+			"ProjectileFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_UltArrow.P_Sparrow_UltArrow",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_ReleaseArrow.P_ReleaseArrow",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_SparrowPrimaryMuzzleFlashRogue.P_SparrowPrimaryMuzzleFlashRogue",
+						"Time": 0.3,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Bow_Release.S_Bow_Release",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Bow_2",
+			"WeaponType": "Bow",
+			"SortOrder": 502,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "연사",
+			"Description": "가장 가까운 적에게 화살을 쏴 원거리 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Bow_2.T_Icon_A_Bow_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 2400,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_UltHit.P_Sparrow_UltHit",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Pierce.S_Hit_Pierce",
+			"ProjectileFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_PrimaryRogue.P_Sparrow_PrimaryRogue",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_ReleaseArrow.P_ReleaseArrow",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_SparrowPrimaryMuzzleFlashRogue.P_SparrowPrimaryMuzzleFlashRogue",
+						"Time": 0.3,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Bow_Release.S_Bow_Release",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Bow_3",
+			"WeaponType": "Bow",
+			"SortOrder": 503,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "화살비",
+			"Description": "여러 갈래로 화살을 쏴 맞은 곳 주변의 적들에게 원거리 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Bow_3.T_Icon_A_Bow_3",
+			"CooldownMs": 12000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 600,
+			"MaxTargets": 8,
+			"DamagePermil": 2312,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_UltHit.P_Sparrow_UltHit",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Pierce.S_Hit_Pierce",
+			"ProjectileFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_UltArrow.P_Sparrow_UltArrow",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": true,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_ReleaseArrow.P_ReleaseArrow",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Lunge_Impact.P_Rampage_Lunge_Impact",
+						"Time": 0.3,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Bow_Release.S_Bow_Release",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Bow_4",
+			"WeaponType": "Bow",
+			"SortOrder": 504,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "올가미 화살",
+			"Description": "가장 가까운 적에게 화살을 쏴 원거리 피해를 주고 묶어 둡니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Bow_4.T_Icon_A_Bow_4",
+			"CooldownMs": 16000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4800,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_ShockwaveImpact.P_Grux_Melee_ShockwaveImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Pierce.S_Hit_Pierce",
+			"ProjectileFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_UltArrow.P_Sparrow_UltArrow",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Trap"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_GoldEnergy.P_GoldEnergy",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Relentless/FX/P_Sevarog_Relentless_Dustkick.P_Sevarog_Relentless_Dustkick",
+						"Time": 0.3,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Bow_Release.S_Bow_Release",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Bow_5",
+			"WeaponType": "Bow",
+			"SortOrder": 505,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "천공의 화살",
+			"Description": "가장 가까운 적에게 빠르게 화살을 쏴 원거리 피해를 주고 마비시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Bow_5.T_Icon_A_Bow_5",
+			"CooldownMs": 20000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 6400,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_UltHit.P_Sparrow_UltHit",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Pierce.S_Hit_Pierce",
+			"ProjectileFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_PrimaryRogue.P_Sparrow_PrimaryRogue",
+			"ProjectileSpeed": 6000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Paralysis"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_ReleaseArrow.P_ReleaseArrow",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Jumpdust.P_Rampage_Jumpdust",
+						"Time": 0.3,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Bow_Release.S_Bow_Release",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_Bow_1",
+			"WeaponType": "Bow",
+			"SortOrder": 511,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "가벼운 시위",
+			"Description": "시위를 당기는 손이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Bow_1.T_Icon_B_Bow_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Bow_2",
+			"WeaponType": "Bow",
+			"SortOrder": 512,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "매의 눈",
+			"Description": "멀리 있는 적의 약점까지 보여 피해와 치명타가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Bow_2.T_Icon_B_Bow_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 1.5
+				},
+				{
+					"Category": "CritChance",
+					"Value": 0.04
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Bow_3",
+			"WeaponType": "Bow",
+			"SortOrder": 513,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "사냥꾼의 호흡",
+			"Description": "숨을 고르고 쏘아 공격이 빨라지고 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Bow_3.T_Icon_B_Bow_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.1
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.1
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_Staff_1",
+			"WeaponType": "Staff",
+			"SortOrder": 601,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "빛의 기둥",
+			"Description": "가장 가까운 적에게 마법 피해를 주고 공중에 띄웁니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Staff_1.T_Icon_A_Staff_1",
+			"CooldownMs": 7000,
+			"Range": 1200,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 1800,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_HitWorld_Undertow.P_Gideon_RMB_HitWorld_Undertow",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Light.S_Hit_Light",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Floating"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Subjugate/FX/P_Sub_Cast.P_Sub_Cast",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Light.S_Magic_Cast_Light",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonFey/FX/Particles/Fey/Effects/P_Fey_Sparkles_Jump.P_Fey_Sparkles_Jump",
+						"Time": 0.4,
+						"Sound": "",
+						"AllTargets": false
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_Staff_2",
+			"WeaponType": "Staff",
+			"SortOrder": 602,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "유성우",
+			"Description": "여러 갈래로 빛의 구체를 날려 맞은 곳 주변의 적들에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Staff_2.T_Icon_A_Staff_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 550,
+			"MaxTargets": 8,
+			"DamagePermil": 1632,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_StabDoll_IMPACT.P_Morigesh_NorthernMystic_StabDoll_IMPACT",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Light.S_Hit_Light",
+			"ProjectileFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_SkillshotAOE_Projectile.P_Morigesh_NorthernMystic_SkillshotAOE_Projectile",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": true,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonMinions/FX/Particles/Minions/Shared/P_MinionMuzzle.P_MinionMuzzle",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Light.S_Magic_Cast_Light",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Staff_3",
+			"WeaponType": "Staff",
+			"SortOrder": 603,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "성광 폭발",
+			"Description": "가장 가까운 적이 있는 곳 주변의 적들에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Staff_3.T_Icon_A_Staff_3",
+			"CooldownMs": 12000,
+			"Range": 1200,
+			"Shape": "AreaAtTarget",
+			"AreaRange": 600,
+			"MaxTargets": 8,
+			"DamagePermil": 2890,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_StabDoll_IMPACT.P_Morigesh_NorthernMystic_StabDoll_IMPACT",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Light.S_Hit_Light",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Jumpdust.P_Rampage_Jumpdust",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Light.S_Magic_Cast_Light",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Subjugate/FX/P_Sevarog_Subjugate_Blast.P_Sevarog_Subjugate_Blast",
+						"Time": 0.4,
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Explosion_Small.S_Explosion_Small",
+						"AllTargets": true
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_Staff_4",
+			"WeaponType": "Staff",
+			"SortOrder": 604,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "속박의 빛",
+			"Description": "가장 가까운 적에게 마법 피해를 주고 묶어 둡니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Staff_4.T_Icon_A_Staff_4",
+			"CooldownMs": 16000,
+			"Range": 1200,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4800,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_SkillshotAOE_Explosion.P_Morigesh_NorthernMystic_SkillshotAOE_Explosion",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Light.S_Hit_Light",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Trap"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_CastPortal_Undertow.P_Gideon_RMB_CastPortal_Undertow",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Light.S_Magic_Cast_Light",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Staff_5",
+			"WeaponType": "Staff",
+			"SortOrder": 605,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "심판의 빛",
+			"Description": "가장 가까운 적에게 마법 피해를 주고 공중에 띄웁니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Staff_5.T_Icon_A_Staff_5",
+			"CooldownMs": 20000,
+			"Range": 1200,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 6400,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_Primary_HitCharacter.P_Morigesh_NorthernMystic_Primary_HitCharacter",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Light.S_Hit_Light",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Floating"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Meteor_Cast_Undertow.P_Meteor_Cast_Undertow",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Lunge_Impact.P_Rampage_Lunge_Impact",
+						"Time": 0.4,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Light.S_Magic_Cast_Light",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonFey/FX/Particles/Fey/Effects/P_Fey_Flower_Glow.P_Fey_Flower_Glow",
+						"Time": 0.4,
+						"Sound": "",
+						"AllTargets": false
+					}
+				]
+			}
+		},
+		{
+			"Id": "B_Staff_1",
+			"WeaponType": "Staff",
+			"SortOrder": 611,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "고요한 마음",
+			"Description": "마음을 가라앉혀 주문을 빨리 완성합니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Staff_1.T_Icon_B_Staff_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Staff_2",
+			"WeaponType": "Staff",
+			"SortOrder": 612,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "마력 집중",
+			"Description": "마력을 한곳에 모아 치명타와 시전 속도가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Staff_2.T_Icon_B_Staff_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.06
+				},
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.1
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Staff_3",
+			"WeaponType": "Staff",
+			"SortOrder": 613,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "대마법사의 축복",
+			"Description": "오래된 축복이 주문을 강하게 만듭니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Staff_3.T_Icon_B_Staff_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.06
+				},
+				{
+					"Category": "CritDamage",
+					"Value": 0.15
+				},
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.1
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_Tome_1",
+			"WeaponType": "Tome",
+			"SortOrder": 701,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "망령 구체",
+			"Description": "여러 갈래로 어둠의 구체를 날려 맞은 곳 주변의 적들에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Tome_1.T_Icon_A_Tome_1",
+			"CooldownMs": 7000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 500,
+			"MaxTargets": 8,
+			"DamagePermil": 1224,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonSevarog/FX/Particles/Abilities/SoulSiphon/FX/P_SiphonImpact.P_SiphonImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Dark.S_Hit_Dark",
+			"ProjectileFx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_Meteor_Trail_Undertow.P_Gideon_Meteor_Trail_Undertow",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": true,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_SparrowBuff.P_SparrowBuff",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Dark.S_Magic_Cast_Dark",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Tome_2",
+			"WeaponType": "Tome",
+			"SortOrder": 702,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "저주 낙인",
+			"Description": "가장 가까운 적에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Tome_2.T_Icon_A_Tome_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 2400,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_SkillshotAOE_Explosion.P_Morigesh_NorthernMystic_SkillshotAOE_Explosion",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Dark.S_Hit_Dark",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/SoulSiphon/FX/P_SiphonCasting.P_SiphonCasting",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Dark.S_Magic_Cast_Dark",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Lunge_Impact.P_Rampage_Lunge_Impact",
+						"Time": 0.4,
+						"Sound": "",
+						"AllTargets": false
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_Tome_3",
+			"WeaponType": "Tome",
+			"SortOrder": 703,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "어둠의 폭발",
+			"Description": "가장 가까운 적에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Tome_3.T_Icon_A_Tome_3",
+			"CooldownMs": 12000,
+			"Range": 1200,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 3400,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_HitWorld_Undertow.P_Gideon_RMB_HitWorld_Undertow",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Dark.S_Hit_Dark",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Meteor_Cast_Undertow.P_Meteor_Cast_Undertow",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Dark.S_Magic_Cast_Dark",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_MeteorBigImpact_Undertow.P_Gideon_MeteorBigImpact_Undertow",
+						"Time": 0.4,
+						"Sound": "",
+						"AllTargets": false
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_Tome_4",
+			"WeaponType": "Tome",
+			"SortOrder": 704,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "영혼 해방",
+			"Description": "가장 가까운 적에게 어둠의 구체를 날려 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Tome_4.T_Icon_A_Tome_4",
+			"CooldownMs": 16000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4800,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonSevarog/FX/Particles/Abilities/SoulSiphon/FX/P_SiphonImpact.P_SiphonImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Dark.S_Hit_Dark",
+			"ProjectileFx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_Meteor_Trail_Undertow.P_Gideon_Meteor_Trail_Undertow",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_CastPortal_Undertow.P_Gideon_RMB_CastPortal_Undertow",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Dark.S_Magic_Cast_Dark",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Tome_5",
+			"WeaponType": "Tome",
+			"SortOrder": 705,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "끝없는 악몽",
+			"Description": "가장 가까운 적에게 마법 피해를 주고 공중에 띄웁니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Tome_5.T_Icon_A_Tome_5",
+			"CooldownMs": 20000,
+			"Range": 1200,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 6400,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonSevarog/FX/Particles/Abilities/SoulSiphon/FX/P_SiphonImpact.P_SiphonImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Dark.S_Hit_Dark",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Floating"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Dark.S_Magic_Cast_Dark",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_CastPortal_Undertow.P_Gideon_RMB_CastPortal_Undertow",
+						"Time": 0.4,
+						"Sound": "",
+						"AllTargets": false
+					}
+				]
+			}
+		},
+		{
+			"Id": "B_Tome_1",
+			"WeaponType": "Tome",
+			"SortOrder": 711,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "금서 해독",
+			"Description": "금지된 문장을 읽어 주문이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Tome_1.T_Icon_B_Tome_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Tome_2",
+			"WeaponType": "Tome",
+			"SortOrder": 712,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "그림자 안개",
+			"Description": "어둠이 몸을 감싸 주는 피해가 늘고 상처가 빨리 아뭅니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Tome_2.T_Icon_B_Tome_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.08
+				},
+				{
+					"Category": "HealthRegen",
+					"Value": 0.4
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Tome_3",
+			"WeaponType": "Tome",
+			"SortOrder": 713,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "어둠의 계약",
+			"Description": "어둠과 계약해 주문이 강해지고 받는 피해가 줄어듭니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Tome_3.T_Icon_B_Tome_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.15
+				},
+				{
+					"Category": "DamageReduction",
+					"Value": 0.05
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_Shotgun_1",
+			"WeaponType": "Shotgun",
+			"SortOrder": 801,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "산탄 사격",
+			"Description": "탄환을 쏴 맞은 곳 주변의 적들에게 원거리 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Shotgun_1.T_Icon_A_Shotgun_1",
+			"CooldownMs": 7000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 500,
+			"MaxTargets": 8,
+			"DamagePermil": 1530,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_HitPlayer_Rogue.P_DaggerThrow_HitPlayer_Rogue",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Bullet.S_Hit_Bullet",
+			"ProjectileFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_SkillShotDash_Projectile_Trail.P_SkillShotDash_Projectile_Trail",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Gun_Shot.S_Gun_Shot",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_HitPlayer_Rogue.P_DaggerThrow_HitPlayer_Rogue",
+						"Time": 0.3,
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Explosion_Small.S_Explosion_Small",
+						"AllTargets": true
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_Shotgun_2",
+			"WeaponType": "Shotgun",
+			"SortOrder": 802,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "파편 수류탄",
+			"Description": "탄환을 쏴 맞은 곳 주변의 적들에게 원거리 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Shotgun_2.T_Icon_A_Shotgun_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 550,
+			"MaxTargets": 8,
+			"DamagePermil": 2040,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_HitPlayer_Rogue.P_DaggerThrow_HitPlayer_Rogue",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Bullet.S_Hit_Bullet",
+			"ProjectileFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_SkillshotAOE_Projectile.P_Morigesh_NorthernMystic_SkillshotAOE_Projectile",
+			"ProjectileSpeed": 2500,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Gun_Shot.S_Gun_Shot",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Lunge/FX/P_Rampage_Lunge_Impact.P_Rampage_Lunge_Impact",
+						"Time": 0.3,
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Explosion_Small.S_Explosion_Small",
+						"AllTargets": true
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_Shotgun_3",
+			"WeaponType": "Shotgun",
+			"SortOrder": 803,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "포박탄",
+			"Description": "가장 가까운 적에게 빠르게 탄환을 쏴 원거리 피해를 주고 묶어 둡니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Shotgun_3.T_Icon_A_Shotgun_3",
+			"CooldownMs": 12000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 3400,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_Primary_Ballistic_HitWorld.P_Sparrow_Primary_Ballistic_HitWorld",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Bullet.S_Hit_Bullet",
+			"ProjectileFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_SkillshotAOE_Projectile.P_Morigesh_NorthernMystic_SkillshotAOE_Projectile",
+			"ProjectileSpeed": 6000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Trap"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/RipplingSmash/FX/P_RipplingSmash_Aligned_Initial.P_RipplingSmash_Aligned_Initial",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ultimate_JumpDust.P_FengMao_Ultimate_JumpDust",
+						"Time": 0.3,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Gun_Shot.S_Gun_Shot",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Shotgun_4",
+			"WeaponType": "Shotgun",
+			"SortOrder": 804,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "철갑탄",
+			"Description": "가장 가까운 적에게 탄환을 쏴 원거리 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Shotgun_4.T_Icon_A_Shotgun_4",
+			"CooldownMs": 16000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4800,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_Sparrow_Primary_Ballistic_HitWorld.P_Sparrow_Primary_Ballistic_HitWorld",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Bullet.S_Hit_Bullet",
+			"ProjectileFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_SkillShotDash_Projectile_Trail.P_SkillShotDash_Projectile_Trail",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/SoulStackPassive/FX/P_SoulStageEmbersBurst.P_SoulStageEmbersBurst",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Gun_Shot.S_Gun_Shot",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Shotgun_5",
+			"WeaponType": "Shotgun",
+			"SortOrder": 805,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "섬멸 포격",
+			"Description": "가장 가까운 적에게 빠르게 탄환을 쏴 원거리 피해를 주고 기절시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Shotgun_5.T_Icon_A_Shotgun_5",
+			"CooldownMs": 20000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 6400,
+			"DamageAdd": 0,
+			"DamageType": "Ranged",
+			"Element": "",
+			"HitFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_HitPlayer_Rogue.P_DaggerThrow_HitPlayer_Rogue",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Bullet.S_Hit_Bullet",
+			"ProjectileFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_SkillShotDash_Projectile_Trail.P_SkillShotDash_Projectile_Trail",
+			"ProjectileSpeed": 6000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Stun"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.3,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Subjugate/FX/P_Sevarog_Subjugate_Blast.P_Sevarog_Subjugate_Blast",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonMinions/FX/Particles/Minions/Shared/P_Minion_Seige_Muzzle.P_Minion_Seige_Muzzle",
+						"Time": 0.3,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Gun_Shot.S_Gun_Shot",
+						"Time": 0.3
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_Shotgun_1",
+			"WeaponType": "Shotgun",
+			"SortOrder": 811,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "빠른 장전",
+			"Description": "탄을 재는 손놀림이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Shotgun_1.T_Icon_B_Shotgun_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Shotgun_2",
+			"WeaponType": "Shotgun",
+			"SortOrder": 812,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "조준 집중",
+			"Description": "조준에 집중해 치명타가 잦고 강해집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Shotgun_2.T_Icon_B_Shotgun_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.05
+				},
+				{
+					"Category": "CritDamage",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Shotgun_3",
+			"WeaponType": "Shotgun",
+			"SortOrder": 813,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "무법자의 긍지",
+			"Description": "거칠 것 없는 사격으로 피해가 크게 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Shotgun_3.T_Icon_B_Shotgun_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_Scimitar_1",
+			"WeaponType": "Scimitar",
+			"SortOrder": 901,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "초승달 베기",
+			"Description": "여러 갈래로 곡도를 던져 맞은 곳 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Scimitar_1.T_Icon_A_Scimitar_1",
+			"CooldownMs": 7000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 500,
+			"MaxTargets": 8,
+			"DamagePermil": 1224,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonShinbi/FX/Particles/Abilities/Primary/FX/P_Mudang_Primary_Impact.P_Mudang_Primary_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonFengMao/FX/Particles/Abilities/Dash/FX/P_SkillShotDash_Projectile_Trail.P_SkillShotDash_Projectile_Trail",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": true,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_Spawn_Rogue.P_DaggerThrow_Spawn_Rogue",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Throw.S_Throw",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Scimitar_2",
+			"WeaponType": "Scimitar",
+			"SortOrder": 902,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "회전 칼날",
+			"Description": "곡도를 던져 맞은 곳 주변의 적들에게 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Scimitar_2.T_Icon_A_Scimitar_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 550,
+			"MaxTargets": 8,
+			"DamagePermil": 2040,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonShinbi/FX/Particles/Abilities/AttackWolves/FX/P_Mudang_AttackWolves_Impact.P_Mudang_AttackWolves_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_Dagger_Projectile_Rogue.P_Dagger_Projectile_Rogue",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_ShockwaveImpact.P_Grux_Melee_ShockwaveImpact",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/HardKnocks/FX/P_SwingMesh.P_SwingMesh",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Throw.S_Throw",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Scimitar_3",
+			"WeaponType": "Scimitar",
+			"SortOrder": 903,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "투척 곡도",
+			"Description": "가장 가까운 적에게 곡도를 던져 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Scimitar_3.T_Icon_A_Scimitar_3",
+			"CooldownMs": 12000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 3400,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonShinbi/FX/Particles/Abilities/Primary/FX/P_Mudang_Primary_Impact.P_Mudang_Primary_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_Dagger_Projectile_Rogue.P_Dagger_Projectile_Rogue",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ultimate_JumpDust.P_FengMao_Ultimate_JumpDust",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_Spawn_Rogue.P_DaggerThrow_Spawn_Rogue",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Throw.S_Throw",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Scimitar_4",
+			"WeaponType": "Scimitar",
+			"SortOrder": 904,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "환영 칼날",
+			"Description": "가장 가까운 적에게 곡도를 던져 근접 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Scimitar_4.T_Icon_A_Scimitar_4",
+			"CooldownMs": 16000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4800,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonShinbi/FX/Particles/Abilities/Primary/FX/P_Mudang_Primary_Impact.P_Mudang_Primary_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_Dagger_Projectile_Rogue.P_Dagger_Projectile_Rogue",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Subjugate/FX/P_Sevarog_Subjugate_Blast.P_Sevarog_Subjugate_Blast",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonKallari/FX/Particles/Kallari/Skins/Rogue/P_DaggerThrow_Spawn_Rogue.P_DaggerThrow_Spawn_Rogue",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Throw.S_Throw",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_Scimitar_5",
+			"WeaponType": "Scimitar",
+			"SortOrder": 905,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "칼날 폭풍",
+			"Description": "가장 가까운 적에게 곡도를 던져 근접 피해를 주고 마비시킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_Scimitar_5.T_Icon_A_Scimitar_5",
+			"CooldownMs": 20000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 6400,
+			"DamageAdd": 0,
+			"DamageType": "Melee",
+			"Element": "",
+			"HitFx": "/Game/ParagonShinbi/FX/Particles/Abilities/AttackWolves/FX/P_Mudang_AttackWolves_Impact.P_Mudang_AttackWolves_Impact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Slash.S_Hit_Slash",
+			"ProjectileFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_Dagger_Projectile.P_Morigesh_NorthernMystic_Dagger_Projectile",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Paralysis"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.25,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSevarog/FX/Particles/Abilities/Subjugate/FX/P_Sevarog_Subjugate_Blast.P_Sevarog_Subjugate_Blast",
+						"Time": 0.0,
+						"Attached": true
+					},
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Abilities/Primary/FX/P_Grux_Melee_ShockwaveImpact.P_Grux_Melee_ShockwaveImpact",
+						"Time": 0.25,
+						"Attached": false,
+						"Location": {
+							"X": 0.0,
+							"Y": 80.0,
+							"Z": 100.0
+						}
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Swing_Light.S_Swing_Light",
+						"Time": 0.15
+					},
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Throw.S_Throw",
+						"Time": 0.25
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_Scimitar_1",
+			"WeaponType": "Scimitar",
+			"SortOrder": 911,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "춤추는 칼끝",
+			"Description": "춤추듯 칼을 휘둘러 공격이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Scimitar_1.T_Icon_B_Scimitar_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Scimitar_2",
+			"WeaponType": "Scimitar",
+			"SortOrder": 912,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "무희의 기세",
+			"Description": "몸놀림이 매서워져 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Scimitar_2.T_Icon_B_Scimitar_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 2.0
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_Scimitar_3",
+			"WeaponType": "Scimitar",
+			"SortOrder": 913,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "사막의 열기",
+			"Description": "뜨거운 열기를 두르고 주는 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_Scimitar_3.T_Icon_B_Scimitar_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "A_ElementalStone_1",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1001,
+			"Kind": "Attack",
+			"Grade": "Uncommon",
+			"Name": "화염 정령",
+			"Description": "가장 가까운 적이 있는 곳 주변의 적들에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_ElementalStone_1.T_Icon_A_ElementalStone_1",
+			"CooldownMs": 7000,
+			"Range": 1200,
+			"Shape": "AreaAtTarget",
+			"AreaRange": 500,
+			"MaxTargets": 8,
+			"DamagePermil": 1530,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_LifeDrain_DamageImpact.P_Morigesh_NorthernMystic_LifeDrain_DamageImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Fire.S_Hit_Fire",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonFengMao/FX/Particles/Abilities/Ultimate/FX/P_FengMao_Ult_Chargeup.P_FengMao_Ult_Chargeup",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Element.S_Magic_Cast_Element",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_MeteorBigImpact_Undertow.P_Gideon_MeteorBigImpact_Undertow",
+						"Time": 0.4,
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Explosion_Small.S_Explosion_Small",
+						"AllTargets": true
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_ElementalStone_2",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1002,
+			"Kind": "Attack",
+			"Grade": "Rare",
+			"Name": "서리 파편",
+			"Description": "여러 갈래로 원소 파편을 날려 맞은 곳 주변의 적들에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_ElementalStone_2.T_Icon_A_ElementalStone_2",
+			"CooldownMs": 9000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 550,
+			"MaxTargets": 8,
+			"DamagePermil": 1632,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_LifeDrain_DamageImpact.P_Morigesh_NorthernMystic_LifeDrain_DamageImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Ice.S_Hit_Ice",
+			"ProjectileFx": "/Game/ParagonRampage/FX/Particles/Rampage_v001_IceBlue/FX/P_Rampage_Ice_Rock_Flying.P_Rampage_Ice_Rock_Flying",
+			"ProjectileSpeed": 4000,
+			"MultiProjectile": true,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_HitWorld_Undertow.P_Gideon_RMB_HitWorld_Undertow",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Element.S_Magic_Cast_Element",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "A_ElementalStone_3",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1003,
+			"Kind": "Attack",
+			"Grade": "Heroic",
+			"Name": "바위 낙하",
+			"Description": "가장 가까운 적이 있는 곳 주변의 적들에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_ElementalStone_3.T_Icon_A_ElementalStone_3",
+			"CooldownMs": 12000,
+			"Range": 1200,
+			"Shape": "AreaAtTarget",
+			"AreaRange": 600,
+			"MaxTargets": 8,
+			"DamagePermil": 2890,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_HitWorld_Undertow.P_Gideon_RMB_HitWorld_Undertow",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Earth.S_Hit_Earth",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonSparrow/FX/Particles/Sparrow/Skins/Rogue/P_SparrowBuff.P_SparrowBuff",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Element.S_Magic_Cast_Element",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonRampage/FX/Particles/Abilities/Ultimate/FX/P_Enrage_Cast.P_Enrage_Cast",
+						"Time": 0.4,
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Explosion_Small.S_Explosion_Small",
+						"AllTargets": true
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_ElementalStone_4",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1004,
+			"Kind": "Attack",
+			"Grade": "Legendary",
+			"Name": "업화",
+			"Description": "가장 가까운 적에게 마법 피해를 줍니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_ElementalStone_4.T_Icon_A_ElementalStone_4",
+			"CooldownMs": 16000,
+			"Range": 1200,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 4800,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_LifeDrain_DamageImpact.P_Morigesh_NorthernMystic_LifeDrain_DamageImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Fire.S_Hit_Fire",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonShinbi/FX/Particles/Abilities/AttackWolves/FX/P_Mudang_AttackWolves_Cast.P_Mudang_AttackWolves_Cast",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Element.S_Magic_Cast_Element",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": [
+					{
+						"Fx": "/Game/ParagonGrux/FX/Particles/Skins/Grux_Beetle_Magma/P_MagmaHardknocks_AOE.P_MagmaHardknocks_AOE",
+						"Time": 0.4,
+						"Sound": "",
+						"AllTargets": false
+					}
+				]
+			}
+		},
+		{
+			"Id": "A_ElementalStone_5",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1005,
+			"Kind": "Attack",
+			"Grade": "Mythic",
+			"Name": "절대 영도",
+			"Description": "가장 가까운 적에게 원소 파편을 날려 마법 피해를 주고 얼립니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_A_ElementalStone_5.T_Icon_A_ElementalStone_5",
+			"CooldownMs": 20000,
+			"Range": 1200,
+			"Shape": "Projectile",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 6400,
+			"DamageAdd": 0,
+			"DamageType": "Spell",
+			"Element": "",
+			"HitFx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_LifeDrain_DamageImpact.P_Morigesh_NorthernMystic_LifeDrain_DamageImpact",
+			"HitSound": "/Game/Art/Common/Sounds/SFX/S_Hit_Ice.S_Hit_Ice",
+			"ProjectileFx": "/Game/ParagonGideon/FX/Particles/Gideon/Skins/Undertow/P_Gideon_RMB_Proj_Undertow.P_Gideon_RMB_Proj_Undertow",
+			"ProjectileSpeed": 2500,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [],
+			"BuffDurationMs": 0,
+			"CrowdControls": [
+				"Frost"
+			],
+			"Leap": false,
+			"DirectHit": true,
+			"Cast": {
+				"LaunchTime": 0.4,
+				"Fx": [
+					{
+						"Fx": "/Game/ParagonMorigesh/FX/Particles/Morigesh/Skins/NorthernMystic/P_Morigesh_NorthernMystic_LifeDrain_DamageImpact.P_Morigesh_NorthernMystic_LifeDrain_DamageImpact",
+						"Time": 0.0,
+						"Attached": true
+					}
+				],
+				"Sounds": [
+					{
+						"Sound": "/Game/Art/Common/Sounds/SFX/S_Magic_Cast_Element.S_Magic_Cast_Element",
+						"Time": 0.0
+					}
+				],
+				"TargetFx": []
+			}
+		},
+		{
+			"Id": "B_ElementalStone_1",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1011,
+			"Kind": "Buff",
+			"Grade": "Uncommon",
+			"Name": "정령의 바람",
+			"Description": "바람 정령이 주문을 거들어 시전이 빨라집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_ElementalStone_1.T_Icon_B_ElementalStone_1",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_ElementalStone_2",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1012,
+			"Kind": "Buff",
+			"Grade": "Heroic",
+			"Name": "정령 결속",
+			"Description": "정령과 마음이 이어져 공격력과 방어력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_ElementalStone_2.T_Icon_B_ElementalStone_2",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 1.0
+				},
+				{
+					"Category": "Defense",
+					"Value": 3.0
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		},
+		{
+			"Id": "B_ElementalStone_3",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1013,
+			"Kind": "Buff",
+			"Grade": "Legendary",
+			"Name": "원소의 춤",
+			"Description": "여러 원소가 함께 춤추며 주는 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_B_ElementalStone_3.T_Icon_B_ElementalStone_3",
+			"CooldownMs": 1000,
+			"Range": 0,
+			"Shape": "Single",
+			"AreaRange": 0,
+			"MaxTargets": 1,
+			"DamagePermil": 0,
+			"DamageAdd": 0,
+			"DamageType": "",
+			"Element": "",
+			"HitFx": "",
+			"HitSound": "",
+			"ProjectileFx": "",
+			"ProjectileSpeed": 0,
+			"MultiProjectile": false,
+			"AreaFx": "",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.2
+				}
+			],
+			"BuffDurationMs": 600000,
+			"CrowdControls": [],
+			"Leap": false,
+			"DirectHit": true
+		}
+	],
+	"Passives": [
+		{
+			"Id": "P_OneHandSword_1",
+			"Grade": "Uncommon",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 121,
+			"Name": "날 세우기",
+			"Description": "검날을 갈아 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_OneHandSword_1.T_Icon_P_OneHandSword_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_OneHandSword_2",
+			"Grade": "Rare",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 122,
+			"Name": "단련된 육체",
+			"Description": "꾸준한 단련으로 체력과 회복력, 공격 속도가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_OneHandSword_2.T_Icon_P_OneHandSword_2",
+			"StatMods": [
+				{
+					"Category": "MaxHealth",
+					"Value": 6.0
+				},
+				{
+					"Category": "HealthRegen",
+					"Value": 0.1
+				},
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.05
+				}
+			]
+		},
+		{
+			"Id": "P_OneHandSword_3",
+			"Grade": "Legendary",
+			"WeaponType": "OneHandSword",
+			"SortOrder": 123,
+			"Name": "검의 극의",
+			"Description": "검의 이치를 깨달아 공격력과 치명타가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_OneHandSword_3.T_Icon_P_OneHandSword_3",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 2.0
+				},
+				{
+					"Category": "CritChance",
+					"Value": 0.02
+				}
+			]
+		},
+		{
+			"Id": "P_TwoHandSword_1",
+			"Grade": "Uncommon",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 221,
+			"Name": "무게 실린 일격",
+			"Description": "온몸의 무게를 실어 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_TwoHandSword_1.T_Icon_P_TwoHandSword_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_TwoHandSword_2",
+			"Grade": "Heroic",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 222,
+			"Name": "검의 궤적",
+			"Description": "큰 궤적으로 휘둘러 공격력과 넉백이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_TwoHandSword_2.T_Icon_P_TwoHandSword_2",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 1.2
+				},
+				{
+					"Category": "KnockbackPower",
+					"Value": 0.1
+				}
+			]
+		},
+		{
+			"Id": "P_TwoHandSword_3",
+			"Grade": "Legendary",
+			"WeaponType": "TwoHandSword",
+			"SortOrder": 223,
+			"Name": "폭풍의 칼날",
+			"Description": "폭풍 같은 칼날로 치명타가 잦고 강해집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_TwoHandSword_3.T_Icon_P_TwoHandSword_3",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.03
+				},
+				{
+					"Category": "CritDamage",
+					"Value": 0.1
+				}
+			]
+		},
+		{
+			"Id": "P_TwoHandMace_1",
+			"Grade": "Uncommon",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 321,
+			"Name": "묵직한 손",
+			"Description": "둔기를 쥔 손이 묵직해져 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_TwoHandMace_1.T_Icon_P_TwoHandMace_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_TwoHandMace_2",
+			"Grade": "Rare",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 322,
+			"Name": "강철 의지",
+			"Description": "강철 같은 의지로 공격 속도와 방어력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_TwoHandMace_2.T_Icon_P_TwoHandMace_2",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.05
+				},
+				{
+					"Category": "Defense",
+					"Value": 1.5
+				},
+				{
+					"Category": "Attack",
+					"Value": 0.4
+				}
+			]
+		},
+		{
+			"Id": "P_TwoHandMace_3",
+			"Grade": "Legendary",
+			"WeaponType": "TwoHandMace",
+			"SortOrder": 323,
+			"Name": "벼락 망치",
+			"Description": "벼락처럼 내리쳐 공격력과 넉백이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_TwoHandMace_3.T_Icon_P_TwoHandMace_3",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 2.0
+				},
+				{
+					"Category": "KnockbackPower",
+					"Value": 0.15
+				}
+			]
+		},
+		{
+			"Id": "P_Dagger_1",
+			"Grade": "Uncommon",
+			"WeaponType": "Dagger",
+			"SortOrder": 421,
+			"Name": "독 바른 칼날",
+			"Description": "칼날에 독을 발라 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Dagger_1.T_Icon_P_Dagger_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_Dagger_2",
+			"Grade": "Heroic",
+			"WeaponType": "Dagger",
+			"SortOrder": 422,
+			"Name": "암살자의 감",
+			"Description": "날카로운 감각으로 공격력과 공격 속도가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Dagger_2.T_Icon_P_Dagger_2",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				},
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.04
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.03
+				}
+			]
+		},
+		{
+			"Id": "P_Dagger_3",
+			"Grade": "Legendary",
+			"WeaponType": "Dagger",
+			"SortOrder": 423,
+			"Name": "그림자 일격",
+			"Description": "그림자에서 찌르는 일격의 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Dagger_3.T_Icon_P_Dagger_3",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.1
+				}
+			]
+		},
+		{
+			"Id": "P_Bow_1",
+			"Grade": "Uncommon",
+			"WeaponType": "Bow",
+			"SortOrder": 521,
+			"Name": "날카로운 화살촉",
+			"Description": "화살촉을 벼려 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Bow_1.T_Icon_P_Bow_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_Bow_2",
+			"Grade": "Rare",
+			"WeaponType": "Bow",
+			"SortOrder": 522,
+			"Name": "바람 읽기",
+			"Description": "바람을 읽어 치명타가 잦아지고 몸놀림이 가벼워집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Bow_2.T_Icon_P_Bow_2",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.015
+				},
+				{
+					"Category": "Dodge",
+					"Value": 0.015
+				}
+			]
+		},
+		{
+			"Id": "P_Bow_3",
+			"Grade": "Legendary",
+			"WeaponType": "Bow",
+			"SortOrder": 523,
+			"Name": "백발백중",
+			"Description": "한 발 한 발이 정확해져 피해가 커지고 방어력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Bow_3.T_Icon_P_Bow_3",
+			"StatMods": [
+				{
+					"Category": "DamageBonus",
+					"Value": 0.1
+				},
+				{
+					"Category": "Defense",
+					"Value": 1.0
+				}
+			]
+		},
+		{
+			"Id": "P_Staff_1",
+			"Grade": "Uncommon",
+			"WeaponType": "Staff",
+			"SortOrder": 621,
+			"Name": "마력 증폭",
+			"Description": "지팡이의 마력이 늘어 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Staff_1.T_Icon_P_Staff_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_Staff_2",
+			"Grade": "Heroic",
+			"WeaponType": "Staff",
+			"SortOrder": 622,
+			"Name": "생명의 샘",
+			"Description": "생명력이 솟아 체력 재생과 피해가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Staff_2.T_Icon_P_Staff_2",
+			"StatMods": [
+				{
+					"Category": "HealthRegen",
+					"Value": 0.15
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.04
+				}
+			]
+		},
+		{
+			"Id": "P_Staff_3",
+			"Grade": "Legendary",
+			"WeaponType": "Staff",
+			"SortOrder": 623,
+			"Name": "빛의 가호",
+			"Description": "빛이 감싸 방어력, 체력 재생, 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Staff_3.T_Icon_P_Staff_3",
+			"StatMods": [
+				{
+					"Category": "Defense",
+					"Value": 1.5
+				},
+				{
+					"Category": "HealthRegen",
+					"Value": 0.1
+				},
+				{
+					"Category": "Attack",
+					"Value": 1.2
+				}
+			]
+		},
+		{
+			"Id": "P_Tome_1",
+			"Grade": "Uncommon",
+			"WeaponType": "Tome",
+			"SortOrder": 721,
+			"Name": "관통하는 주문",
+			"Description": "주문이 깊이 파고들어 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Tome_1.T_Icon_P_Tome_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_Tome_2",
+			"Grade": "Heroic",
+			"WeaponType": "Tome",
+			"SortOrder": 722,
+			"Name": "금지된 지식",
+			"Description": "금지된 지식으로 공격 속도와 피해가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Tome_2.T_Icon_P_Tome_2",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.06
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.05
+				}
+			]
+		},
+		{
+			"Id": "P_Tome_3",
+			"Grade": "Legendary",
+			"WeaponType": "Tome",
+			"SortOrder": 723,
+			"Name": "심연의 장막",
+			"Description": "심연의 장막이 적을 밀어내고 몸을 지킵니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Tome_3.T_Icon_P_Tome_3",
+			"StatMods": [
+				{
+					"Category": "Defense",
+					"Value": 1.5
+				},
+				{
+					"Category": "KnockbackPower",
+					"Value": 0.15
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.04
+				}
+			]
+		},
+		{
+			"Id": "P_Shotgun_1",
+			"Grade": "Uncommon",
+			"WeaponType": "Shotgun",
+			"SortOrder": 821,
+			"Name": "화약 증량",
+			"Description": "화약을 더 넣어 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Shotgun_1.T_Icon_P_Shotgun_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_Shotgun_2",
+			"Grade": "Rare",
+			"WeaponType": "Shotgun",
+			"SortOrder": 822,
+			"Name": "방아쇠 감각",
+			"Description": "방아쇠를 당기는 감이 좋아져 치명타와 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Shotgun_2.T_Icon_P_Shotgun_2",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.015
+				},
+				{
+					"Category": "Attack",
+					"Value": 0.6
+				}
+			]
+		},
+		{
+			"Id": "P_Shotgun_3",
+			"Grade": "Legendary",
+			"WeaponType": "Shotgun",
+			"SortOrder": 823,
+			"Name": "강화 탄피",
+			"Description": "단단한 탄피로 받는 피해가 줄고 주는 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Shotgun_3.T_Icon_P_Shotgun_3",
+			"StatMods": [
+				{
+					"Category": "DamageReduction",
+					"Value": 0.03
+				},
+				{
+					"Category": "Defense",
+					"Value": 1.0
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.06
+				}
+			]
+		},
+		{
+			"Id": "P_Scimitar_1",
+			"Grade": "Uncommon",
+			"WeaponType": "Scimitar",
+			"SortOrder": 921,
+			"Name": "벼린 곡도",
+			"Description": "곡도를 벼려 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Scimitar_1.T_Icon_P_Scimitar_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_Scimitar_2",
+			"Grade": "Uncommon",
+			"WeaponType": "Scimitar",
+			"SortOrder": 922,
+			"Name": "날렵한 손목",
+			"Description": "손목이 날렵해져 치명타가 잦아집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Scimitar_2.T_Icon_P_Scimitar_2",
+			"StatMods": [
+				{
+					"Category": "CritChance",
+					"Value": 0.02
+				}
+			]
+		},
+		{
+			"Id": "P_Scimitar_3",
+			"Grade": "Rare",
+			"WeaponType": "Scimitar",
+			"SortOrder": 923,
+			"Name": "바람의 발놀림",
+			"Description": "바람처럼 움직여 공격 속도와 회피가 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_Scimitar_3.T_Icon_P_Scimitar_3",
+			"StatMods": [
+				{
+					"Category": "AttackSpeed",
+					"Value": 0.05
+				},
+				{
+					"Category": "Dodge",
+					"Value": 0.015
+				}
+			]
+		},
+		{
+			"Id": "P_ElementalStone_1",
+			"Grade": "Uncommon",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1021,
+			"Name": "불씨 깨우기",
+			"Description": "정령석 속 불씨를 깨워 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_ElementalStone_1.T_Icon_P_ElementalStone_1",
+			"StatMods": [
+				{
+					"Category": "Attack",
+					"Value": 0.8
+				}
+			]
+		},
+		{
+			"Id": "P_ElementalStone_2",
+			"Grade": "Heroic",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1022,
+			"Name": "대지의 수호",
+			"Description": "대지 정령이 지켜 체력과 방어력, 공격력이 늘어납니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_ElementalStone_2.T_Icon_P_ElementalStone_2",
+			"StatMods": [
+				{
+					"Category": "MaxHealth",
+					"Value": 10.0
+				},
+				{
+					"Category": "Defense",
+					"Value": 1.0
+				},
+				{
+					"Category": "Attack",
+					"Value": 0.6
+				}
+			]
+		},
+		{
+			"Id": "P_ElementalStone_3",
+			"Grade": "Legendary",
+			"WeaponType": "ElementalStone",
+			"SortOrder": 1023,
+			"Name": "원소 조화",
+			"Description": "원소가 조화를 이뤄 받는 피해가 줄고 주는 피해가 커집니다.",
+			"Icon": "/Game/Art/Common/Icons/Skills/T_Icon_P_ElementalStone_3.T_Icon_P_ElementalStone_3",
+			"StatMods": [
+				{
+					"Category": "DamageReduction",
+					"Value": 0.03
+				},
+				{
+					"Category": "DamageBonus",
+					"Value": 0.06
+				}
+			]
+		}
+	]
+}

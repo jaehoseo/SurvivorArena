@@ -1,0 +1,12 @@
+{
+ "UAL": {
+  "convert_scene_unit": false,
+  "import_uniform_scale": 100.0,
+  "strip_root": "root"
+ },
+ "Slime": {
+  "convert_scene_unit": true,
+  "import_uniform_scale": 1.0,
+  "strip_root": "Root"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "generated": "2026-12-07 12:45:26",
+ "map": "/Game/Art/Realistic/Maps/RuinsArena.RuinsArena",
+ "placed": {
+  "pillar": 4,
+  "landmark": 14,
+  "tree": 81,
+  "boulder": 373,
+  "flower": 50,
+  "pebble": 904,
+  "ruin": 224,
+  "cliff": 61
+ },
+ "blockers": 575,
+ "missing_meshes": [],
+ "errors": [],
+ "minimap": {
+  "texture": "/Game/Art/Realistic/Maps/T_Minimap_RuinsArena.T_Minimap_RuinsArena",
+  "world_min": [
+   -40000.0,
+   -40000.0
+  ],
+  "world_size": 80000.0,
+  "brightness": 89.6,
+  "exposure_bias": 3.6
+ },
+ "loading": {
+  "texture": "/Game/Art/Realistic/Maps/T_Loading_RuinsArena.T_Loading_RuinsArena",
+  "brightness": 53.9,
+  "exposure_bias": 6.06
+ }
+}

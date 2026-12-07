@@ -1,0 +1,1925 @@
+{
+ "generated": "2026-12-07 19:44:18",
+ "fixed": [],
+ "problems": [],
+ "characters": {
+  "NuianMale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+   "bounds": {
+    "origin": [
+     0.0,
+     11.2,
+     127.2
+    ],
+    "size": [
+     194.3,
+     130.8,
+     254.3
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "knight",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_knight.MI_knight",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/knight_texture.knight_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB115F60) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      11.2,
+      127.2
+     ],
+     "extent": [
+      97.125,
+      65.389,
+      127.156
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/sword_1handed.sword_1handed": [
+     {
+      "slot": "knight",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_knight.MI_knight",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/knight_texture.knight_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB115F20) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ],
+    "/Game/Art/LowPoly/KayKit/Props/shield_badge_color.shield_badge_color": [
+     {
+      "slot": "knight",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_knight.MI_knight",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/knight_texture.knight_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB115E20) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "FerreFemale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Rogue.Rogue",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.9,
+     108.8
+    ],
+    "size": [
+     194.5,
+     114.4,
+     218.0
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "rogue",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_rogue.MI_rogue",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/rogue_texture.rogue_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB115E20) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -0.9,
+      108.8
+     ],
+     "extent": [
+      97.235,
+      57.193,
+      109.016
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/dagger.dagger": [
+     {
+      "slot": "rogue",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_rogue.MI_rogue",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/rogue_texture.rogue_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB1AEB60) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "DwarfFemale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Rogue_Hooded.Rogue_Hooded",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.8,
+     108.4
+    ],
+    "size": [
+     194.5,
+     109.9,
+     217.3
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "rogue",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_rogue.MI_rogue",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/rogue_texture.rogue_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1AE9A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      0.8,
+      108.5
+     ],
+     "extent": [
+      97.235,
+      54.96,
+      108.656
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/sword_1handed.sword_1handed": [
+     {
+      "slot": "knight",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_knight.MI_knight",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/knight_texture.knight_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB115FE0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ],
+    "/Game/Art/LowPoly/KayKit/Props/dagger.dagger": [
+     {
+      "slot": "rogue",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_rogue.MI_rogue",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/rogue_texture.rogue_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB115E20) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "DwarfMale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+   "bounds": {
+    "origin": [
+     0.0,
+     11.2,
+     127.2
+    ],
+    "size": [
+     194.3,
+     130.8,
+     254.3
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "knight",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_knight.MI_knight",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/knight_texture.knight_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB115E20) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      11.2,
+      127.2
+     ],
+     "extent": [
+      97.125,
+      65.389,
+      127.156
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 120.9,
+    "ratio": 0.9739,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/sword_2handed_color.sword_2handed_color": [
+     {
+      "slot": "knight",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_knight.MI_knight",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/knight_texture.knight_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB1AE9A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "WarbornMale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Barbarian.Barbarian",
+   "bounds": {
+    "origin": [
+     0.0,
+     10.7,
+     119.9
+    ],
+    "size": [
+     194.3,
+     126.4,
+     239.8
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "barbarian",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_barbarian.MI_barbarian",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/barbarian_texture.barbarian_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1AE9A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      10.7,
+      119.9
+     ],
+     "extent": [
+      97.126,
+      63.195,
+      119.891
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 120.9,
+    "ratio": 0.9739,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/axe_2handed.axe_2handed": [
+     {
+      "slot": "barbarian",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_barbarian.MI_barbarian",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/barbarian_texture.barbarian_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB15EDE0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "ElfFemale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Ranger.Ranger",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.0,
+     113.5
+    ],
+    "size": [
+     194.3,
+     104.9,
+     227.5
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "ranger",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_ranger.MI_ranger",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/ranger_texture.ranger_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB15EFE0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      1.0,
+      113.5
+     ],
+     "extent": [
+      97.126,
+      52.469,
+      113.75
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/bow_withString.bow_withString": [
+     {
+      "slot": "ranger",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_ranger.MI_ranger",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/ranger_texture.ranger_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB15EDA0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "NuianFemale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Ranger.Ranger",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.0,
+     113.5
+    ],
+    "size": [
+     194.3,
+     104.9,
+     227.5
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "ranger",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_ranger.MI_ranger",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/ranger_texture.ranger_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB15EFA0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      1.0,
+      113.5
+     ],
+     "extent": [
+      97.126,
+      52.469,
+      113.75
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/crossbow_2handed.crossbow_2handed": [
+     {
+      "slot": "rogue",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_rogue.MI_rogue",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/rogue_texture.rogue_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB15EF60) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "HariharanFemale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Mage.Mage",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.7,
+     132.5
+    ],
+    "size": [
+     194.3,
+     196.6,
+     265.5
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "mage",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_mage.MI_mage",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/mage_texture.mage_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB15E9E0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      1.7,
+      132.5
+     ],
+     "extent": [
+      97.125,
+      98.325,
+      132.734
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/staff.staff": [
+     {
+      "slot": "mage",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_mage.MI_mage",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/mage_texture.mage_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB15EBE0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "WarbornFemale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Mage.Mage",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.7,
+     132.5
+    ],
+    "size": [
+     194.3,
+     196.6,
+     265.5
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "mage",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_mage.MI_mage",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/mage_texture.mage_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A20A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      1.7,
+      132.5
+     ],
+     "extent": [
+      97.125,
+      98.325,
+      132.734
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/spellbook_open.spellbook_open": [
+     {
+      "slot": "mage",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_mage.MI_mage",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/mage_texture.mage_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB1A22E0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "HariharanMale": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Characters/Rogue_Hooded.Rogue_Hooded",
+   "bounds": {
+    "origin": [
+     0.0,
+     0.8,
+     108.4
+    ],
+    "size": [
+     194.5,
+     109.9,
+     217.3
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "rogue",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_rogue.MI_rogue",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/rogue_texture.rogue_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A26A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      0.8,
+      108.5
+     ],
+     "extent": [
+      97.235,
+      54.96,
+      108.656
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 122.78,
+    "ratio": 0.989,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/wand.wand": [
+     {
+      "slot": "mage",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_mage.MI_mage",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/mage_texture.mage_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB1A25E0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ],
+    "/Game/Art/LowPoly/KayKit/Props/smokebomb.smokebomb": [
+     {
+      "slot": "rogue",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_rogue.MI_rogue",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/rogue_texture.rogue_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB1A2820) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "monsters": {
+  "Mandragora": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Enemies/Puglin.Puglin",
+   "bounds": {
+    "origin": [
+     0.0,
+     -14.5,
+     46.2
+    ],
+    "size": [
+     146.8,
+     61.1,
+     93.1
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "slots": [
+    {
+     "slot": "MI_Puglin",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Puglin.MI_Puglin",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/Quaternius/Textures/T_Puglin_BaseColor_1.T_Puglin_BaseColor_1",
+       "size": [
+        2048,
+        2048
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A54E0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard.UAL1_Standard",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -14.5,
+      46.2
+     ],
+     "extent": [
+      73.398,
+      30.529,
+      46.547
+     ]
+    },
+    "bone": "Head",
+    "ref_height": 156.88,
+    "anim_height": 152.56,
+    "ratio": 0.9725,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {}
+  },
+  "Sarracenia": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Enemies/Imp.Imp",
+   "bounds": {
+    "origin": [
+     0.0,
+     -15.4,
+     83.7
+    ],
+    "size": [
+     175.4,
+     67.6,
+     167.8
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard_Skeleton.UAL1_Standard_Skeleton",
+   "slots": [
+    {
+     "slot": "MI_Imp",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Imp.MI_Imp",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/Quaternius/Textures/T_Imp_BaseColor_1.T_Imp_BaseColor_1",
+       "size": [
+        2048,
+        2048
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A5960) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/Quaternius/UAL/UAL1_Standard.UAL1_Standard",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -15.4,
+      83.7
+     ],
+     "extent": [
+      87.691,
+      33.81,
+      83.891
+     ]
+    },
+    "bone": "Head",
+    "ref_height": 156.88,
+    "anim_height": 152.56,
+    "ratio": 0.9725,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {}
+  },
+  "IronpieceSlime": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Monsters/Slime.Slime",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.0,
+     96.0
+    ],
+    "size": [
+     253.7,
+     306.2,
+     194.8
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Slime_Skeleton.Slime_Skeleton",
+   "slots": [
+    {
+     "slot": "Body",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Slime_Body.MI_Slime_Body",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A5BA0) {r: 0.266400, g: 0.799100, b: 0.141300, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Eyes",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Slime_Eyes.MI_Slime_Eyes",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A5420) {r: 0.016000, g: 0.016000, b: 0.016000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/Quaternius/Monsters/Slime.Slime",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -0.0,
+      96.0
+     ],
+     "extent": [
+      126.839,
+      153.088,
+      97.406
+     ]
+    },
+    "bone": "RightEye_end",
+    "ref_height": 174.58,
+    "anim_height": 174.58,
+    "ratio": 1.0,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {}
+  },
+  "SkeletonArcher": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Rogue.Skeleton_Rogue",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.5,
+     115.4
+    ],
+    "size": [
+     194.3,
+     115.3,
+     230.8
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "skeleton",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A5E60) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Glow",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_Glow.MI_Glow",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A59A0) {r: 1.000000, g: 1.000000, b: 0.190000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -0.5,
+      115.4
+     ],
+     "extent": [
+      97.125,
+      57.64,
+      115.391
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 104.36,
+    "ratio": 0.8407,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/Skeleton_Crossbow.Skeleton_Crossbow": [
+     {
+      "slot": "skeleton",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB1A5BE0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "Wolf": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Minion.Skeleton_Minion",
+   "bounds": {
+    "origin": [
+     0.0,
+     -0.2,
+     108.3
+    ],
+    "size": [
+     193.8,
+     91.2,
+     216.6
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "skeleton",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A5F60) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Glow",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_Glow.MI_Glow",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A59A0) {r: 1.000000, g: 1.000000, b: 0.190000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -0.2,
+      108.3
+     ],
+     "extent": [
+      96.909,
+      45.612,
+      108.312
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 104.36,
+    "ratio": 0.8407,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/Skeleton_Blade.Skeleton_Blade": [
+     {
+      "slot": "skeleton",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB1A52E0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "Drowned": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Warrior.Skeleton_Warrior",
+   "bounds": {
+    "origin": [
+     0.0,
+     -2.9,
+     129.5
+    ],
+    "size": [
+     194.3,
+     145.9,
+     259.0
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "skeleton",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A51A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Glow",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_Glow.MI_Glow",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB1A52A0) {r: 1.000000, g: 1.000000, b: 0.190000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -2.9,
+      129.5
+     ],
+     "extent": [
+      97.125,
+      72.939,
+      129.516
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 104.36,
+    "ratio": 0.8407,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/Skeleton_Axe.Skeleton_Axe": [
+     {
+      "slot": "skeleton",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB0F90A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "BloodyEvilPriest": {
+   "mesh": "/Game/Art/LowPoly/KayKit/Enemies/Skeleton_Mage.Skeleton_Mage",
+   "bounds": {
+    "origin": [
+     0.0,
+     1.9,
+     131.5
+    ],
+    "size": [
+     193.8,
+     173.5,
+     263.0
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/KayKit/Characters/Knight_Skeleton.Knight_Skeleton",
+   "slots": [
+    {
+     "slot": "skeleton",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+       "size": [
+        1024,
+        1024
+       ],
+       "never_stream": true,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB0F9220) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Glow",
+     "material": {
+      "path": "/Game/Art/LowPoly/KayKit/Materials/MI_Glow.MI_Glow",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB0F9320) {r: 1.000000, g: 1.000000, b: 0.190000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/KayKit/Characters/Knight.Knight",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      1.9,
+      131.5
+     ],
+     "extent": [
+      96.909,
+      86.765,
+      131.516
+     ]
+    },
+    "bone": "head",
+    "ref_height": 124.14,
+    "anim_height": 104.36,
+    "ratio": 0.8407,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {
+    "/Game/Art/LowPoly/KayKit/Props/Skeleton_Staff.Skeleton_Staff": [
+     {
+      "slot": "skeleton",
+      "material": {
+       "path": "/Game/Art/LowPoly/KayKit/Materials/MI_skeleton.MI_skeleton",
+       "class": "MaterialInstanceConstant",
+       "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "base_color": {
+        "path": "/Game/Art/LowPoly/KayKit/Textures/skeleton_texture.skeleton_texture",
+        "size": [
+         1024,
+         1024
+        ],
+        "never_stream": true,
+        "virtual_texture_streaming": false,
+        "srgb": true,
+        "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+        "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+        "mip_gen": "<TextureMipGenSettings.TMGS_FROM_TEXTURE_GROUP: 0>"
+       },
+       "tint": "<Struct 'LinearColor' (0x00000243BB0F95A0) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+       "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+       "used_with_skeletal_mesh": true,
+       "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+      }
+     }
+    ]
+   }
+  },
+  "Atrad": {
+   "mesh": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon.Dragon_Dragon",
+   "bounds": {
+    "origin": [
+     0.0,
+     -4.4,
+     205.6
+    ],
+    "size": [
+     341.0,
+     371.1,
+     385.2
+    ]
+   },
+   "physics_asset": null,
+   "skeleton": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon_Dragon_Skeleton.Dragon_Dragon_Skeleton",
+   "slots": [
+    {
+     "slot": "Main",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Dragon_Main.MI_Dragon_Main",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB0F9460) {r: 0.049700, g: 0.011600, b: 0.014400, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Wings",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Dragon_Wings.MI_Dragon_Wings",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB0F9320) {r: 0.013400, g: 0.013400, b: 0.013400, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Belly",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Dragon_Belly.MI_Dragon_Belly",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB0F98E0) {r: 0.326400, g: 0.226100, b: 0.023500, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    },
+    {
+     "slot": "Claws",
+     "material": {
+      "path": "/Game/Art/LowPoly/Quaternius/Materials/MI_Dragon_Claws.MI_Dragon_Claws",
+      "class": "MaterialInstanceConstant",
+      "parent": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "base_color": {
+       "path": "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+       "size": [
+        32,
+        32
+       ],
+       "never_stream": false,
+       "virtual_texture_streaming": false,
+       "srgb": true,
+       "compression": "<TextureCompressionSettings.TC_DEFAULT: 0>",
+       "lod_group": "<TextureGroup.TEXTUREGROUP_WORLD: 0>",
+       "mip_gen": "<TextureMipGenSettings.TMGS_SHARPEN4: 6>"
+      },
+      "tint": "<Struct 'LinearColor' (0x00000243BB0F97E0) {r: 0.009000, g: 0.009000, b: 0.009000, a: 1.000000}>",
+      "base_material": "/Game/Art/LowPoly/Materials/M_LP_Standard.M_LP_Standard",
+      "used_with_skeletal_mesh": true,
+      "blend_mode": "<BlendMode.BLEND_OPAQUE: 0>"
+     }
+    }
+   ],
+   "idle_size": {
+    "measured_with": "/Game/Art/LowPoly/Quaternius/Monsters/Dragon.Dragon_Dragon",
+    "component_bounds": {
+     "origin": [
+      0.0,
+      -4.4,
+      205.6
+     ],
+     "extent": [
+      170.484,
+      185.574,
+      192.625
+     ]
+    },
+    "bone": "Wing4_L",
+    "ref_height": 342.67,
+    "anim_height": 342.67,
+    "ratio": 1.0,
+    "root_scale": [
+     100.0,
+     100.0,
+     100.0
+    ]
+   },
+   "equipment": {}
+  }
+ },
+ "errors": []
+}

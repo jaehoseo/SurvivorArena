@@ -1,0 +1,391 @@
+{
+ "generated": "2026-12-07 11:31:00",
+ "heroes": {
+  "FengMao": {
+   "mesh": "/Game/ParagonFengMao/Characters/Heroes/FengMao/Meshes/FengMao_GDC.FengMao_GDC",
+   "head_height": 196.2,
+   "bounds": {
+    "origin": [
+     -0.1,
+     34.8,
+     155.5
+    ],
+    "size": [
+     305.6,
+     678.7,
+     332.9
+    ],
+    "top": 322.0,
+    "bottom": -10.9
+   },
+   "facing_yaw": 90.0,
+   "brightness": 97.3,
+   "coverage": 0.362,
+   "light_candela": 98.1
+  },
+  "Kallari": {
+   "mesh": "/Game/ParagonKallari/Characters/Heroes/Kallari/Meshes/Kallari.Kallari",
+   "head_height": 165.7,
+   "bounds": {
+    "origin": [
+     0.0,
+     -50.8,
+     131.1
+    ],
+    "size": [
+     357.9,
+     261.1,
+     281.4
+    ],
+    "top": 271.9,
+    "bottom": -9.6
+   },
+   "facing_yaw": 90.0,
+   "brightness": 94.2,
+   "coverage": 0.355,
+   "light_candela": 125.47
+  },
+  "Shinbi": {
+   "mesh": "/Game/ParagonShinbi/Characters/Heroes/Shinbi/Meshes/Shinbi.Shinbi",
+   "head_height": 171.1,
+   "bounds": {
+    "origin": [
+     -0.0,
+     31.0,
+     137.0
+    ],
+    "size": [
+     194.1,
+     189.2,
+     293.4
+    ],
+    "top": 283.7,
+    "bottom": -9.7
+   },
+   "facing_yaw": 90.0,
+   "brightness": 118.5,
+   "coverage": 0.315,
+   "light_candela": 40.0
+  },
+  "Greystone": {
+   "mesh": "/Game/ParagonGreystone/Characters/Heroes/Greystone/Meshes/Greystone.Greystone",
+   "head_height": 185.5,
+   "bounds": {
+    "origin": [
+     9.1,
+     45.5,
+     148.5
+    ],
+    "size": [
+     304.9,
+     338.7,
+     318.6
+    ],
+    "top": 307.8,
+    "bottom": -10.8
+   },
+   "facing_yaw": 90.0,
+   "brightness": 76.8,
+   "coverage": 0.456,
+   "light_candela": 40.0
+  },
+  "Sevarog": {
+   "mesh": "/Game/ParagonSevarog/Characters/Heroes/Sevarog/Meshes/Sevarog.Sevarog",
+   "head_height": 251.7,
+   "bounds": {
+    "origin": [
+     0.0,
+     19.0,
+     240.3
+    ],
+    "size": [
+     413.8,
+     614.3,
+     482.1
+    ],
+    "top": 481.3,
+    "bottom": -0.8
+   },
+   "facing_yaw": null,
+   "brightness": 96.6,
+   "coverage": 0.609,
+   "light_candela": 419.73
+  },
+  "Sparrow": {
+   "mesh": "/Game/ParagonSparrow/Characters/Heroes/Sparrow/Meshes/Sparrow.Sparrow",
+   "head_height": 164.6,
+   "bounds": {
+    "origin": [
+     0.0,
+     -5.4,
+     111.8
+    ],
+    "size": [
+     160.6,
+     75.5,
+     396.6
+    ],
+    "top": 310.1,
+    "bottom": -86.5
+   },
+   "facing_yaw": 90.0,
+   "brightness": 96.5,
+   "coverage": 0.289,
+   "light_candela": 92.31
+  },
+  "Belica": {
+   "mesh": "/Game/ParagonLtBelica/Characters/Heroes/Belica/Meshes/Belica.Belica",
+   "head_height": 169.9,
+   "bounds": {
+    "origin": [
+     -0.3,
+     -2.9,
+     131.0
+    ],
+    "size": [
+     191.8,
+     133.5,
+     320.1
+    ],
+    "top": 291.1,
+    "bottom": -29.1
+   },
+   "facing_yaw": 90.0,
+   "brightness": 98.2,
+   "coverage": 0.311,
+   "light_candela": 87.65
+  },
+  "Fey": {
+   "mesh": "/Game/ParagonFey/Characters/Heroes/Fey/Meshes/Fey_GDC.Fey_GDC",
+   "head_height": 136.8,
+   "bounds": {
+    "origin": [
+     0.0,
+     -20.7,
+     136.0
+    ],
+    "size": [
+     333.9,
+     174.0,
+     292.0
+    ],
+    "top": 282.0,
+    "bottom": -10.0
+   },
+   "facing_yaw": 90.0,
+   "brightness": 128.5,
+   "coverage": 0.522,
+   "light_candela": 40.0
+  },
+  "Morigesh": {
+   "mesh": "/Game/ParagonMorigesh/Characters/Heroes/Morigesh/Meshes/Morigesh.Morigesh",
+   "head_height": 168.4,
+   "bounds": {
+    "origin": [
+     0.0,
+     10.8,
+     140.9
+    ],
+    "size": [
+     191.6,
+     161.2,
+     302.4
+    ],
+    "top": 292.1,
+    "bottom": -10.3
+   },
+   "facing_yaw": 90.0,
+   "brightness": 70.9,
+   "coverage": 0.381,
+   "light_candela": 40.0
+  },
+  "Gideon": {
+   "mesh": "/Game/ParagonGideon/Characters/Heroes/Gideon/Meshes/Gideon.Gideon",
+   "head_height": 167.2,
+   "bounds": {
+    "origin": [
+     0.0,
+     -2.9,
+     135.2
+    ],
+    "size": [
+     289.7,
+     105.0,
+     289.3
+    ],
+    "top": 279.8,
+    "bottom": -9.5
+   },
+   "facing_yaw": 90.2,
+   "brightness": 101.0,
+   "coverage": 0.424,
+   "light_candela": 116.82
+  }
+ },
+ "measured": {
+  "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Melee_Dawn": {
+   "bounds": {
+    "origin": [
+     0.0,
+     50.9,
+     127.4
+    ],
+    "size": [
+     259.5,
+     348.4,
+     272.6
+    ],
+    "top": 263.7,
+    "bottom": -8.9
+   },
+   "facing_yaw": 90.0,
+   "head_height": 138.9
+  },
+  "/Game/ParagonMinions/Characters/Minions/Dusk_Minions/Meshes/Minion_Lane_Melee_Dusk": {
+   "bounds": {
+    "origin": [
+     0.0,
+     55.3,
+     124.1
+    ],
+    "size": [
+     289.0,
+     330.6,
+     265.8
+    ],
+    "top": 257.0,
+    "bottom": -8.8
+   },
+   "facing_yaw": 90.0,
+   "head_height": 138.9
+  },
+  "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Ranged_Dawn": {
+   "bounds": {
+    "origin": [
+     0.0,
+     18.5,
+     119.6
+    ],
+    "size": [
+     259.3,
+     222.1,
+     255.9
+    ],
+    "top": 247.5,
+    "bottom": -8.4
+   },
+   "facing_yaw": 90.0,
+   "head_height": 138.9
+  },
+  "/Game/ParagonMinions/Characters/Minions/Dusk_Minions/Meshes/Minion_Lane_Ranged_Dusk": {
+   "bounds": {
+    "origin": [
+     0.0,
+     22.3,
+     122.6
+    ],
+    "size": [
+     259.9,
+     260.7,
+     262.5
+    ],
+    "top": 253.8,
+    "bottom": -8.7
+   },
+   "facing_yaw": 90.0,
+   "head_height": 138.9
+  },
+  "/Game/ParagonMinions/Characters/Minions/Down_Minions/Meshes/Minion_Lane_Super_Dawn": {
+   "bounds": {
+    "origin": [
+     0.0,
+     57.9,
+     164.3
+    ],
+    "size": [
+     482.3,
+     451.9,
+     351.3
+    ],
+    "top": 340.0,
+    "bottom": -11.3
+   },
+   "facing_yaw": 90.0,
+   "head_height": 176.9
+  },
+  "/Game/ParagonMinions/Characters/Buff/Buff_Red/Meshes/Buff_Red": {
+   "bounds": {
+    "origin": [
+     0.0,
+     -5.9,
+     171.0
+    ],
+    "size": [
+     453.8,
+     137.4,
+     369.7
+    ],
+    "top": 355.9,
+    "bottom": -13.9
+   },
+   "facing_yaw": 90.0,
+   "head_height": 214.5
+  },
+  "/Game/ParagonMinions/Characters/Buff/Buff_Black/Meshes/Buff_Black": {
+   "bounds": {
+    "origin": [
+     0.0,
+     0.5,
+     171.5
+    ],
+    "size": [
+     191.5,
+     426.6,
+     370.1
+    ],
+    "top": 356.6,
+    "bottom": -13.5
+   },
+   "facing_yaw": 90.0,
+   "head_height": 206.7
+  },
+  "/Game/ParagonRampage/Characters/Heroes/Rampage/Meshes/Rampage": {
+   "bounds": {
+    "origin": [
+     37.7,
+     -10.7,
+     159.2
+    ],
+    "size": [
+     694.7,
+     371.1,
+     342.8
+    ],
+    "top": 330.6,
+    "bottom": -12.2
+   },
+   "facing_yaw": 90.0,
+   "head_height": 193.0
+  },
+  "/Game/ParagonGrux/Characters/Heroes/Grux/Meshes/Grux": {
+   "bounds": {
+    "origin": [
+     0.0,
+     52.3,
+     160.2
+    ],
+    "size": [
+     321.7,
+     433.0,
+     344.1
+    ],
+    "top": 332.3,
+    "bottom": -11.8
+   },
+   "facing_yaw": null,
+   "head_height": 197.8
+  }
+ },
+ "missing_paths": [],
+ "errors": []
+}

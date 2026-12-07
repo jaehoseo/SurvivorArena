@@ -1,0 +1,35 @@
+{
+ "generated": "2026-12-07 22:57:14",
+ "map": "/Game/Art/LowPoly/Maps/ForestClearing.ForestClearing",
+ "placed": {
+  "pillar": 4,
+  "landmark": 14,
+  "tree": 192,
+  "bigtree": 19,
+  "bush": 193,
+  "flower": 332,
+  "boulder": 356,
+  "pebble": 686,
+  "ruin": 148,
+  "deadtree": 44,
+  "cliff": 180
+ },
+ "blockers": 777,
+ "missing_meshes": [],
+ "errors": [],
+ "minimap": {
+  "texture": "/Game/Art/LowPoly/Maps/T_Minimap_ForestClearing.T_Minimap_ForestClearing",
+  "world_min": [
+   -40000.0,
+   -40000.0
+  ],
+  "world_size": 80000.0,
+  "brightness": 78.9,
+  "exposure_bias": 4.52
+ },
+ "loading": {
+  "texture": "/Game/Art/LowPoly/Maps/T_Loading_ForestClearing.T_Loading_ForestClearing",
+  "brightness": 59.1,
+  "exposure_bias": 5.41
+ }
+}
